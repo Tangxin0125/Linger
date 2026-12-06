@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">Langue</string>
+    <string name="language_system">Langue du système</string>
+    <string name="status_signing_out">Déconnexion…</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="action_back_to_top">Retour en haut</string>
+    <string name="action_finish_reorder">Terminer la réorganisation</string>
+    <string name="action_reorder">Réorganiser</string>
+    <string name="action_sort_order">Tri : %s</string>
+    <string name="quality_original">Original</string>
+    <string name="section_favorites">Favoris</string>
+    <string name="section_playlists">Playlists</string>
+    <string name="section_cached">Titres en cache</string>
+    <string name="section_downloaded">Titres enregistrés</string>
+    <string name="section_songs">Titres</string>
+    <string name="section_albums">Albums</string>
+    <string name="section_artists">Artistes</string>
+    <string name="section_genres">Genres</string>
+    <string name="palette_indigo">Indigo</string>
+    <string name="palette_teal">Bleu-vert</string>
+    <string name="palette_rose">Rose vif</string>
+    <string name="palette_amber">Ambre</string>
+    <string name="palette_violet">Violet</string>
+    <string name="palette_forest">Vert forêt</string>
+    <string name="palette_jasmine">Jasmin</string>
+    <string name="bitrate_128">128 kbit/s</string>
+    <string name="bitrate_256">256 kbit/s</string>
+    <string name="bitrate_320">320 kbit/s</string>
+</resources>

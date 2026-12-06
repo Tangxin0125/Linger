@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">भाषा</string>
+    <string name="language_system">सिस्टम की भाषा</string>
+    <string name="status_signing_out">साइन आउट हो रहा है…</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_confirm">पुष्टि करें</string>
+    <string name="action_back_to_top">शुरू में लौटें</string>
+    <string name="action_finish_reorder">क्रम बदलना पूरा करें</string>
+    <string name="action_reorder">क्रम बदलें</string>
+    <string name="action_sort_order">क्रम: %s</string>
+    <string name="quality_original">मूल</string>
+    <string name="section_favorites">पसंदीदा गाने</string>
+    <string name="section_playlists">प्लेलिस्ट</string>
+    <string name="section_cached">कैश में गाने</string>
+    <string name="section_downloaded">सहेजे गए गाने</string>
+    <string name="section_songs">गाने</string>
+    <string name="section_albums">एल्बम</string>
+    <string name="section_artists">कलाकार</string>
+    <string name="section_genres">शैलियाँ</string>
+    <string name="palette_indigo">इंडिगो</string>
+    <string name="palette_teal">नीला-हरा</string>
+    <string name="palette_rose">गहरा गुलाबी</string>
+    <string name="palette_amber">ऐम्बर</string>
+    <string name="palette_violet">बैंगनी</string>
+    <string name="palette_forest">वन-हरा</string>
+    <string name="palette_jasmine">चमेली</string>
+    <string name="bitrate_128">128 kbps</string>
+    <string name="bitrate_256">256 kbps</string>
+    <string name="bitrate_320">320 kbps</string>
+</resources>

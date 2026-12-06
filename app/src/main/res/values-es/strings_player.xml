@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">Nada en reproducción</string>
+    <string name="player_back">Atrás</string>
+    <string name="player_guide_seek">Desliza hacia dentro desde el borde de la pantalla y traza un círculo para ajustar la posición de reproducción</string>
+    <string name="player_guide_exit">Desliza hacia arriba desde la parte inferior de la pantalla para salir del reproductor</string>
+    <string name="player_previous_track">Canción anterior</string>
+    <string name="player_pause">Pausar</string>
+    <string name="player_play">Reproducir</string>
+    <string name="player_next_track">Siguiente canción</string>
+    <string name="player_queue">Cola de reproducción</string>
+    <string name="player_remove_favorite">Quitar de favoritos</string>
+    <string name="player_add_favorite">Añadir a favoritos</string>
+    <string name="player_volume">Volumen</string>
+    <string name="player_order_repeat_one">Orden: repetir una canción</string>
+    <string name="player_order_shuffle">Orden: aleatorio</string>
+    <string name="player_order_sequential">Orden: secuencial</string>
+    <string name="player_mode_repeat_one">Repetir una canción</string>
+    <string name="player_mode_shuffle">Orden aleatorio</string>
+    <string name="player_mode_sequential">Reproducir en orden</string>
+    <string name="player_list_loop_on">Repetir cola: sí</string>
+    <string name="player_list_loop_off">Repetir cola: no</string>
+    <string name="player_repeat_queue">Repetir cola</string>
+    <string name="player_play_once">Reproducir la cola una vez</string>
+    <string name="player_timer_running">Temporizador (activo)</string>
+    <string name="player_timer">Temporizador</string>
+    <string name="player_empty_queue">Cola vacía</string>
+    <string name="player_move_to_top">Mover al inicio</string>
+    <string name="player_remove_from_queue">Quitar de la cola</string>
+    <string name="player_cancel">Cancelar</string>
+    <string name="player_timer_finish_track">Reproducir la última canción hasta el final</string>
+    <string name="player_timer_turn_off">Desactivar temporizador</string>
+    <string name="player_unknown_track">Canción desconocida</string>
+    <string name="player_unknown_album">Álbum desconocido</string>
+    <string name="player_unknown_artist">Artista desconocido</string>
+    <string name="player_untitled_playlist">Lista de reproducción sin nombre</string>
+    <string name="player_artist">Artista</string>
+    <string name="player_play_next">Reproducir a continuación</string>
+    <string name="player_remove_download">Borrar archivo local</string>
+    <string name="player_save_offline">Guardar localmente</string>
+    <string name="player_remove_cache">Quitar de la caché</string>
+    <string name="player_cache">Guardar en caché</string>
+    <string name="player_track_details">Detalles de la canción</string>
+    <string name="player_confirm_remove_cache">¿Quitar de la caché?</string>
+    <string name="player_confirm_remove_download">¿Borrar el archivo local?</string>
+    <string name="player_remove_cache_message">La copia en caché se borrará del reloj. Se volverá a crear la próxima vez que se reproduzca la canción</string>
+    <string name="player_remove_download_message">El archivo se borrará del reloj. Tendrás que guardarlo de nuevo para escuchar sin conexión</string>
+    <string name="player_artwork_saved">Portada guardada en el reloj</string>
+    <string name="player_artwork_save_failed">No se pudo guardar la portada</string>
+    <string name="player_artwork_save_gallery">Guardar portada en la galería</string>
+    <string name="player_artwork_download_original">Descargar portada original</string>
+    <string name="player_timer_status">Fin de reproducción en %1$s (%2$s)</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s %2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="one">%1$d canción</item>
+        <item quantity="other">%1$d canciones</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="one">%1$d álbum</item>
+        <item quantity="other">%1$d álbumes</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="one">%1$d segundo</item>
+        <item quantity="other">%1$d segundos</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">Desvanecer durante los últimos 30 segundos</string>
+</resources>

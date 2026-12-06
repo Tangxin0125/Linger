@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">Кэшировать список</string>
+    <string name="library_collection_download_title">Скачать плейлист?</string>
+    <string name="library_collection_cache_running">Кэширование списка…</string>
+    <string name="library_collection_cache_partial">Часть треков в кэше</string>
+    <string name="library_collection_cache_complete">Весь список в кэше</string>
+    <string name="library_collection_cache_continue">Завершить кэширование списка</string>
+    <string name="library_collection_cache_delete">Удалить кэш списка</string>
+    <string name="library_collection_cache_delete_title">Удалить кэш этого списка?</string>
+    <string name="library_collection_cache_pause_title">Приостановить кэширование списка?</string>
+    <string name="library_collection_cache_incomplete">Не все треки попали в кэш. Проверьте подключение и лимит кэша</string>
+    <string name="library_no_cached_playlists">Нет плейлистов в кэше</string>
+</resources>

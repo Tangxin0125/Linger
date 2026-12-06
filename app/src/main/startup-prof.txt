@@ -1,0 +1,5 @@
+Lcom/linger/wear/LingerApp;
+Lcom/linger/wear/MainActivity;
+Lcom/linger/wear/ui/LingerRootKt;
+Lcom/linger/wear/core/design/**;
+Lcom/linger/wear/data/settings/SettingsRepository;

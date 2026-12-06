@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">Tidak ada lagu yang diputar</string>
+    <string name="player_back">Kembali</string>
+    <string name="player_guide_seek">Usap ke dalam dari tepi layar dan buat lingkaran untuk menyesuaikan posisi pemutaran</string>
+    <string name="player_guide_exit">Usap ke atas dari bagian bawah layar untuk keluar dari pemutar</string>
+    <string name="player_previous_track">Lagu sebelumnya</string>
+    <string name="player_pause">Jeda</string>
+    <string name="player_play">Putar</string>
+    <string name="player_next_track">Lagu berikutnya</string>
+    <string name="player_queue">Antrean putar</string>
+    <string name="player_remove_favorite">Hapus dari favorit</string>
+    <string name="player_add_favorite">Tambah ke favorit</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_order_repeat_one">Urutan putar: ulang satu lagu</string>
+    <string name="player_order_shuffle">Urutan putar: acak</string>
+    <string name="player_order_sequential">Urutan putar: sesuai antrean</string>
+    <string name="player_mode_repeat_one">Ulang satu lagu</string>
+    <string name="player_mode_shuffle">Putar acak</string>
+    <string name="player_mode_sequential">Putar berurutan</string>
+    <string name="player_list_loop_on">Ulang antrean aktif</string>
+    <string name="player_list_loop_off">Ulang antrean nonaktif</string>
+    <string name="player_repeat_queue">Ulangi antrean</string>
+    <string name="player_play_once">Putar antrean sekali</string>
+    <string name="player_timer_running">Timer (aktif)</string>
+    <string name="player_timer">Timer</string>
+    <string name="player_empty_queue">Antrean kosong</string>
+    <string name="player_move_to_top">Pindah ke awal</string>
+    <string name="player_remove_from_queue">Hapus dari antrean</string>
+    <string name="player_cancel">Batal</string>
+    <string name="player_timer_finish_track">Putar lagu terakhir sampai selesai</string>
+    <string name="player_timer_turn_off">Matikan timer</string>
+    <string name="player_unknown_track">Lagu tidak dikenal</string>
+    <string name="player_unknown_album">Album tidak dikenal</string>
+    <string name="player_unknown_artist">Artis tidak dikenal</string>
+    <string name="player_untitled_playlist">Daftar putar tanpa nama</string>
+    <string name="player_artist">Artis</string>
+    <string name="player_play_next">Jadikan lagu berikutnya di antrean</string>
+    <string name="player_remove_download">Hapus file lokal</string>
+    <string name="player_save_offline">Simpan secara lokal</string>
+    <string name="player_remove_cache">Hapus cache</string>
+    <string name="player_cache">Masukkan lagu ke cache</string>
+    <string name="player_track_details">Detail lagu</string>
+    <string name="player_confirm_remove_cache">Hapus cache?</string>
+    <string name="player_confirm_remove_download">Hapus file lokal?</string>
+    <string name="player_remove_cache_message">Lagu akan dihapus dari cache jam tangan dan dimasukkan lagi saat diputar berikutnya</string>
+    <string name="player_remove_download_message">File akan dihapus dari jam tangan. Simpan lagi di jam tangan agar bisa diputar offline</string>
+    <string name="player_artwork_saved">Sampul tersimpan di jam tangan</string>
+    <string name="player_artwork_save_failed">Gagal menyimpan sampul</string>
+    <string name="player_artwork_save_gallery">Simpan sampul ke galeri</string>
+    <string name="player_artwork_download_original">Unduh sampul asli</string>
+    <string name="player_timer_status">Pemutaran berhenti dalam %1$s (%2$s)</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s %2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="other">%1$d menit</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="other">%1$d detik</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">Pudar selama 30 detik terakhir</string>
+</resources>

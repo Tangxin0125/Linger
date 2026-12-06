@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Setelan</string>
+    <string name="settings_server">Server</string>
+    <string name="settings_palette">Palet warna</string>
+    <string name="settings_quality">Kualitas audio</string>
+    <string name="settings_cache">Cache</string>
+    <string name="settings_home">Beranda</string>
+    <string name="settings_connected_primary">Online · alamat utama</string>
+    <string name="settings_connected_backup">Online · alamat cadangan</string>
+    <string name="settings_connecting">Menghubungkan…</string>
+    <string name="settings_offline">Offline</string>
+    <string name="settings_quality_subtitle">Sesuaikan kualitas audio</string>
+    <string name="settings_cache_limit_summary">Batas: %1$s</string>
+    <string name="settings_address">Alamat</string>
+    <string name="settings_backup_address">Alamat cadangan</string>
+    <string name="settings_primary_address">Alamat utama</string>
+    <string name="settings_not_set">Belum diatur</string>
+    <string name="settings_user">Pengguna</string>
+    <string name="settings_status">Status</string>
+    <string name="settings_latency">Latensi</string>
+    <string name="settings_server_version">Versi</string>
+    <string name="settings_unknown">Tidak diketahui</string>
+    <string name="settings_admin">Admin</string>
+    <string name="settings_yes">Ya</string>
+    <string name="settings_no">Tidak</string>
+    <string name="settings_library">Koleksi musik</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d ms</string>
+    <string name="settings_reconnect">Sambungkan ulang</string>
+    <string name="settings_rechecked">Koneksi diperiksa ulang</string>
+    <string name="settings_edit_server">Edit server</string>
+    <string name="settings_quick_scan">Pindai cepat</string>
+    <string name="settings_full_scan">Pindai seluruh koleksi</string>
+    <string name="settings_quick_scan_sent">Pemindaian cepat diminta</string>
+    <string name="settings_full_scan_sent">Pemindaian seluruh koleksi diminta</string>
+    <string name="settings_scan_failed">Gagal meminta pemindaian</string>
+    <string name="settings_logout">Keluar dari server</string>
+    <string name="settings_logout_title">Keluar dari server?</string>
+    <string name="settings_logout_message">Audio dan sampul di cache akan dihapus. Lagu unduhan tetap di jam tangan</string>
+    <string name="settings_target_play">Putar</string>
+    <string name="settings_target_download">Simpan</string>
+    <string name="settings_bitrate">Laju bit</string>
+    <string name="settings_format">Format</string>
+    <string name="settings_download_note">Penyimpanan internal: %1$s</string>
+    <string name="settings_quality_mismatch_warning">Jika kualitas pemutaran dan cache berbeda, dua file audio akan dimuat saat pemutaran. Ini meningkatkan penggunaan data jaringan</string>
+    <string name="settings_no_embedded_cover">Sampul tidak bisa disematkan</string>
+    <string name="settings_audio_cache">Cache audio</string>
+    <string name="settings_artwork_cache">Cache sampul</string>
+    <string name="settings_total_cache">Total cache</string>
+    <string name="settings_cache_streams">Masukkan lagu yang sudah diputar ke cache</string>
+    <string name="settings_cache_limit">Batas cache</string>
+    <string name="settings_view_cleanup">Status pembersihan</string>
+    <string name="settings_clear_audio">Hapus cache audio</string>
+    <string name="settings_clear_artwork">Hapus cache gambar</string>
+    <string name="settings_clear_audio_title">Hapus cache audio?</string>
+    <string name="settings_clear_artwork_title">Hapus cache gambar?</string>
+    <string name="settings_clear_audio_message">Hanya audio yang masuk cache saat diputar atau secara manual yang dihapus. Lagu unduhan tetap di jam tangan</string>
+    <string name="settings_cleanup_running">Menghapus cache…</string>
+    <string name="settings_cleanup_success">Cache dihapus</string>
+    <string name="settings_cleanup_failed">Gagal menghapus cache</string>
+    <string name="settings_cleanup_idle">Tidak ada tugas pembersihan cache</string>
+    <string name="settings_back_to_cache">Kembali ke setelan cache</string>
+    <string name="settings_size_gb">%1$d GB</string>
+    <string name="settings_size_mb">%1$d MB</string>
+    <string name="settings_size_gb_decimal">%1$.2f GB</string>
+    <string name="settings_size_mb_decimal">%1$.1f MB</string>
+    <string name="settings_size_kb">%1$.0f KB</string>
+    <string name="settings_size_bytes">%1$d B</string>
+    <string name="settings_home_sections">Bagian beranda</string>
+    <string name="settings_home_keep_one">Sisakan minimal satu</string>
+    <string name="settings_home_keep_one_toast">Sisakan minimal satu bagian beranda</string>
+    <string name="settings_drag_to_reorder">Seret untuk mengurutkan</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="other">%1$d bagian</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+    <string name="settings_player">Pemutar</string>
+    <string name="settings_player_subtitle">Sesuaikan perilaku pemutar</string>
+    <string name="settings_soft_listening">Dengarkan dengan lembut</string>
+    <string name="settings_soft_listening_description">Mengurangi detail frekuensi tinggi dan ketajaman suara agar audio tidak terlalu menstimulasi saat didengarkan</string>
+</resources>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">Альбомы</string>
+    <string name="library_artists">Исполнители</string>
+    <string name="library_genres">Жанры</string>
+    <string name="library_playlists">Плейлисты</string>
+    <string name="library_songs">Треки</string>
+    <string name="library_album">Альбом</string>
+    <string name="library_artist">Исполнитель</string>
+    <string name="library_genre">Жанр</string>
+    <string name="library_search">Поиск</string>
+    <string name="library_settings">Настройки</string>
+    <string name="library_offline">Вы не в сети</string>
+    <string name="library_catalog_needs_server">Подключитесь к серверу, чтобы открыть каталог</string>
+    <string name="library_loading">Загрузка…</string>
+    <string name="library_loading_albums">Загрузка альбомов</string>
+    <string name="library_loading_artists">Загрузка исполнителей</string>
+    <string name="library_loading_genres">Загрузка жанров</string>
+    <string name="library_loading_playlists">Загрузка плейлистов</string>
+    <string name="library_loading_songs">Загрузка треков</string>
+    <string name="library_loading_local_songs">Загрузка локальных треков</string>
+    <string name="library_sort_by">Сортировать по</string>
+    <string name="library_sort_albums">Сортировка альбомов</string>
+    <string name="library_sort_artists">Сортировка исполнителей</string>
+    <string name="library_sort_genres">Сортировка жанров</string>
+    <string name="library_sort_name">Название</string>
+    <string name="library_sort_title">Название трека</string>
+    <string name="library_sort_year">Год</string>
+    <string name="library_sort_added">Дата добавления</string>
+    <string name="library_sort_album_count">Число альбомов</string>
+    <string name="library_sort_song_count">Число треков</string>
+    <string name="library_sorted_by">Сортировка: %1$s</string>
+    <string name="library_retry">Повторить</string>
+    <string name="library_retry_later">Повторите попытку позже</string>
+    <string name="library_load_retry">Ошибка загрузки · Повторить</string>
+    <string name="library_no_songs">Здесь пока нет треков</string>
+    <string name="library_no_local_category_songs">Нет локальных треков в этой категории</string>
+    <string name="library_album_load_error">Не удалось загрузить альбом</string>
+    <string name="library_play">Воспроизвести</string>
+    <string name="library_shuffle">Воспроизвести в случайном порядке</string>
+    <string name="library_view_artist">К исполнителю</string>
+    <string name="library_artist_needs_server">Подключитесь к серверу, чтобы открыть страницу исполнителя</string>
+    <string name="library_no_cached_genre_songs">Треков этого жанра нет в кэше</string>
+    <string name="library_no_genre_songs">В этом жанре нет треков</string>
+    <string name="library_playlist_load_error">Не удалось загрузить плейлист</string>
+    <string name="library_playlists_need_server">Подключитесь к серверу, чтобы открыть плейлисты</string>
+    <string name="library_song_details">Сведения о треке</string>
+    <string name="library_song_read_error">Не удалось прочитать данные трека</string>
+    <string name="library_song_missing">Файла или записи о треке больше нет</string>
+    <string name="library_unknown">Неизвестно</string>
+    <string name="library_unknown_album">Неизвестный альбом</string>
+    <string name="library_unknown_artist">Неизвестный исполнитель</string>
+    <string name="library_unknown_song">Неизвестный трек</string>
+    <string name="library_album_artist">Исполнитель альбома</string>
+    <string name="library_track_number">№ трека</string>
+    <string name="library_disc_number">№ диска</string>
+    <string name="library_file_format">Формат файла</string>
+    <string name="library_original_format">Исходный формат</string>
+    <string name="library_bitrate">Битрейт</string>
+    <string name="library_bit_depth">Разрядность</string>
+    <string name="library_file_size">Размер файла</string>
+    <string name="library_duration">Длительность</string>
+    <string name="library_downloaded">Скачанные треки</string>
+    <string name="library_loading_downloaded">Чтение скачанных треков</string>
+    <string name="library_downloaded_read_error">Не удалось прочитать данные скачанных треков</string>
+    <string name="library_no_downloaded">Нет скачанных треков</string>
+    <string name="library_cancel_download">Отменить скачивание?</string>
+    <string name="library_cached">Треки в кэше</string>
+    <string name="library_loading_cached">Загрузка треков из кэша</string>
+    <string name="library_no_cached">Нет треков в кэше</string>
+    <string name="library_favorites">Избранное</string>
+    <string name="library_syncing">Синхронизация</string>
+    <string name="library_sync_failed">Сбой синхронизации</string>
+    <string name="library_loading_favorites">Загрузка избранного</string>
+    <string name="library_no_favorites">В избранном пока пусто</string>
+    <string name="library_no_cached_favorites">Нет избранных треков в кэше</string>
+    <string name="library_deleted">Удалено</string>
+    <string name="library_deleted_download">Локальный файл удалён</string>
+    <string name="library_deleted_cache">Удалено из кэша</string>
+    <string name="library_plays_next">Трек прозвучит следующим</string>
+    <string name="library_tab_songs">Треки</string>
+    <string name="library_tab_albums">Альбомы</string>
+    <string name="library_tab_artists">Исполнители</string>
+    <string name="library_search_songs">Поиск треков</string>
+    <string name="library_search_albums">Поиск альбомов</string>
+    <string name="library_search_artists">Поиск исполнителей</string>
+    <string name="library_search_failed">Поиск не удался. Повторите попытку позже</string>
+    <string name="library_searching">Поиск…</string>
+    <string name="library_search_offline">Офлайн · Поиск только по содержимому часов</string>
+    <string name="library_search_no_results">Ничего не найдено</string>
+    <string name="library_home_offline">Офлайн · Только то, что на часах</string>
+    <string name="library_kbps">%1$d кбит/с</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="one">%1$d трек</item>
+        <item quantity="few">%1$d трека</item>
+        <item quantity="many">%1$d треков</item>
+        <item quantity="other">%1$d трека</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="one">%1$d альбом</item>
+        <item quantity="few">%1$d альбома</item>
+        <item quantity="many">%1$d альбомов</item>
+        <item quantity="other">%1$d альбома</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="one">%1$d исполнитель</item>
+        <item quantity="few">%1$d исполнителя</item>
+        <item quantity="many">%1$d исполнителей</item>
+        <item quantity="other">%1$d исполнителя</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="one">%1$d жанр</item>
+        <item quantity="few">%1$d жанра</item>
+        <item quantity="many">%1$d жанров</item>
+        <item quantity="other">%1$d жанра</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="one">%1$d плейлист</item>
+        <item quantity="few">%1$d плейлиста</item>
+        <item quantity="many">%1$d плейлистов</item>
+        <item quantity="other">%1$d плейлиста</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="one">Офлайн · %1$d трек</item>
+        <item quantity="few">Офлайн · %1$d трека</item>
+        <item quantity="many">Офлайн · %1$d треков</item>
+        <item quantity="other">Офлайн · %1$d трека</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="one">%1$d загрузка в процессе</item>
+        <item quantity="few">%1$d загрузки в процессе</item>
+        <item quantity="many">%1$d загрузок в процессе</item>
+        <item quantity="other">%1$d загрузки в процессе</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="one">%1$d бит</item>
+        <item quantity="few">%1$d бита</item>
+        <item quantity="many">%1$d бит</item>
+        <item quantity="other">%1$d бита</item>
+    </plurals>
+</resources>

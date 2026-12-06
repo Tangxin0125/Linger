@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">অ্যালবাম</string>
+    <string name="library_artists">শিল্পী</string>
+    <string name="library_genres">সংগীতের ধরন</string>
+    <string name="library_playlists">প্লেলিস্ট</string>
+    <string name="library_songs">গান</string>
+    <string name="library_album">অ্যালবাম</string>
+    <string name="library_artist">শিল্পী</string>
+    <string name="library_genre">ধরন</string>
+    <string name="library_search">খুঁজুন</string>
+    <string name="library_settings">সেটিংস</string>
+    <string name="library_offline">আপনি অফলাইনে আছেন</string>
+    <string name="library_catalog_needs_server">ক্যাটালগ দেখতে সার্ভারে সংযোগ করুন</string>
+    <string name="library_loading">লোড হচ্ছে…</string>
+    <string name="library_loading_albums">অ্যালবাম লোড হচ্ছে</string>
+    <string name="library_loading_artists">শিল্পীর তালিকা লোড হচ্ছে</string>
+    <string name="library_loading_genres">সংগীতের ধরন লোড হচ্ছে</string>
+    <string name="library_loading_playlists">প্লেলিস্ট লোড হচ্ছে</string>
+    <string name="library_loading_songs">গান লোড হচ্ছে</string>
+    <string name="library_loading_local_songs">ঘড়িতে থাকা গান লোড হচ্ছে</string>
+    <string name="library_sort_by">সাজানোর ধরন</string>
+    <string name="library_sort_albums">অ্যালবাম সাজান</string>
+    <string name="library_sort_artists">শিল্পীর তালিকা সাজান</string>
+    <string name="library_sort_genres">ধরনের তালিকা সাজান</string>
+    <string name="library_sort_name">নাম</string>
+    <string name="library_sort_title">গানের নাম</string>
+    <string name="library_sort_year">বছর</string>
+    <string name="library_sort_added">যোগ করার সময়</string>
+    <string name="library_sort_album_count">অ্যালবামের সংখ্যা</string>
+    <string name="library_sort_song_count">গানের সংখ্যা</string>
+    <string name="library_sorted_by">সাজানো হয়েছে: %1$s</string>
+    <string name="library_retry">আবার চেষ্টা করুন</string>
+    <string name="library_retry_later">পরে আবার চেষ্টা করুন</string>
+    <string name="library_load_retry">লোড হয়নি · আবার চেষ্টা করুন</string>
+    <string name="library_no_songs">এখানে এখনও গান নেই</string>
+    <string name="library_no_local_category_songs">এই বিভাগে ঘড়িতে কোনো গান নেই</string>
+    <string name="library_album_load_error">অ্যালবাম লোড হয়নি</string>
+    <string name="library_play">চালান</string>
+    <string name="library_shuffle">এলোমেলোভাবে চালান</string>
+    <string name="library_view_artist">শিল্পী দেখুন</string>
+    <string name="library_artist_needs_server">শিল্পীর বিস্তারিত তথ্য দেখতে সার্ভারে সংযোগ করুন</string>
+    <string name="library_no_cached_genre_songs">এই ধরনের গান ক্যাশে নেই</string>
+    <string name="library_no_genre_songs">এই ধরনের কোনো গান নেই</string>
+    <string name="library_playlist_load_error">প্লেলিস্ট লোড হয়নি</string>
+    <string name="library_playlists_need_server">প্লেলিস্ট দেখতে সার্ভারে সংযোগ করুন</string>
+    <string name="library_song_details">গানের বিবরণ</string>
+    <string name="library_song_read_error">গানের তথ্য পড়া যায়নি</string>
+    <string name="library_song_missing">ফাইল বা গানের রেকর্ডটি আর নেই</string>
+    <string name="library_unknown">অজানা</string>
+    <string name="library_unknown_album">অজানা অ্যালবাম</string>
+    <string name="library_unknown_artist">অজানা শিল্পী</string>
+    <string name="library_unknown_song">অজানা গান</string>
+    <string name="library_album_artist">অ্যালবাম শিল্পী</string>
+    <string name="library_track_number">ট্র্যাক নং</string>
+    <string name="library_disc_number">ডিস্ক নং</string>
+    <string name="library_file_format">ফাইলের ফরম্যাট</string>
+    <string name="library_original_format">মূল ফরম্যাট</string>
+    <string name="library_bitrate">বিটরেট</string>
+    <string name="library_bit_depth">বিটের গভীরতা</string>
+    <string name="library_file_size">ফাইলের আকার</string>
+    <string name="library_duration">সময়কাল</string>
+    <string name="library_downloaded">ডাউনলোড করা গান</string>
+    <string name="library_loading_downloaded">ডাউনলোড করা গান লোড হচ্ছে</string>
+    <string name="library_downloaded_read_error">ডাউনলোড করা গান পড়া যায়নি</string>
+    <string name="library_no_downloaded">ডাউনলোড করা গান নেই</string>
+    <string name="library_cancel_download">ডাউনলোড বাতিল করবেন?</string>
+    <string name="library_cached">ক্যাশ করা গান</string>
+    <string name="library_loading_cached">ক্যাশ করা গান লোড হচ্ছে</string>
+    <string name="library_no_cached">ক্যাশে গান নেই</string>
+    <string name="library_favorites">পছন্দের গান</string>
+    <string name="library_syncing">সিঙ্ক হচ্ছে</string>
+    <string name="library_sync_failed">সিঙ্ক ব্যর্থ হয়েছে</string>
+    <string name="library_loading_favorites">পছন্দের গান লোড হচ্ছে</string>
+    <string name="library_no_favorites">এখনও পছন্দের গান নেই</string>
+    <string name="library_no_cached_favorites">পছন্দের কোনো গান ক্যাশে নেই</string>
+    <string name="library_deleted">মুছে ফেলা হয়েছে</string>
+    <string name="library_deleted_download">ঘড়ি থেকে ফাইল মুছে ফেলা হয়েছে</string>
+    <string name="library_deleted_cache">ক্যাশ মুছে ফেলা হয়েছে</string>
+    <string name="library_plays_next">এর পরেই বাজবে</string>
+    <string name="library_tab_songs">গান</string>
+    <string name="library_tab_albums">অ্যালবাম</string>
+    <string name="library_tab_artists">শিল্পী</string>
+    <string name="library_search_songs">গান খুঁজুন</string>
+    <string name="library_search_albums">অ্যালবাম খুঁজুন</string>
+    <string name="library_search_artists">শিল্পী খুঁজুন</string>
+    <string name="library_search_failed">খোঁজ ব্যর্থ। পরে আবার চেষ্টা করুন</string>
+    <string name="library_searching">খোঁজা হচ্ছে…</string>
+    <string name="library_search_offline">অফলাইন · শুধু ঘড়ির কনটেন্টে খোঁজ</string>
+    <string name="library_search_no_results">কিছু পাওয়া যায়নি</string>
+    <string name="library_home_offline">অফলাইন · শুধু ঘড়িতে থাকা কনটেন্ট দেখানো হচ্ছে</string>
+    <string name="library_kbps">%1$d কেবিপিএস</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="one">%1$dটি গান</item>
+        <item quantity="other">%1$dটি গান</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="one">%1$dটি অ্যালবাম</item>
+        <item quantity="other">%1$dটি অ্যালবাম</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="one">%1$d জন শিল্পী</item>
+        <item quantity="other">%1$d জন শিল্পী</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="one">%1$dটি ধরন</item>
+        <item quantity="other">%1$dটি ধরন</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="one">%1$dটি প্লেলিস্ট</item>
+        <item quantity="other">%1$dটি প্লেলিস্ট</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="one">অফলাইন · %1$dটি গান</item>
+        <item quantity="other">অফলাইন · %1$dটি গান</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="one">%1$dটি ডাউনলোড চলছে</item>
+        <item quantity="other">%1$dটি ডাউনলোড চলছে</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="one">%1$d বিট</item>
+        <item quantity="other">%1$d বিট</item>
+    </plurals>
+</resources>

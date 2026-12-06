@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">Masukkan daftar ke cache</string>
+    <string name="library_collection_download_title">Unduh daftar putar?</string>
+    <string name="library_collection_cache_running">Sedang memasukkan daftar ke cache</string>
+    <string name="library_collection_cache_partial">Sebagian lagu ada di cache</string>
+    <string name="library_collection_cache_complete">Seluruh daftar ada di cache</string>
+    <string name="library_collection_cache_continue">Lanjutkan menyimpan seluruh daftar ke cache</string>
+    <string name="library_collection_cache_delete">Hapus cache daftar ini</string>
+    <string name="library_collection_cache_delete_title">Hapus cache daftar ini?</string>
+    <string name="library_collection_cache_pause_title">Jeda pengisian cache daftar ini?</string>
+    <string name="library_collection_cache_incomplete">Sebagian lagu gagal masuk cache. Periksa koneksi jaringan dan batas cache</string>
+    <string name="library_no_cached_playlists">Tidak ada daftar putar di cache</string>
+</resources>

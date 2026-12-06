@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">कुछ नहीं चल रहा</string>
+    <string name="player_back">वापस</string>
+    <string name="player_guide_seek">प्लेबैक की प्रगति बदलने के लिए स्क्रीन के किनारे से अंदर की ओर स्वाइप करें और एक गोला बनाएँ</string>
+    <string name="player_guide_exit">प्लेयर से बाहर निकलने के लिए स्क्रीन के नीचे से ऊपर की ओर स्वाइप करें</string>
+    <string name="player_previous_track">पिछला गाना</string>
+    <string name="player_pause">पॉज़ करें</string>
+    <string name="player_play">चलाएँ</string>
+    <string name="player_next_track">अगला गाना</string>
+    <string name="player_queue">गानों की कतार</string>
+    <string name="player_remove_favorite">पसंदीदा से हटाएँ</string>
+    <string name="player_add_favorite">पसंदीदा में जोड़ें</string>
+    <string name="player_volume">आवाज़</string>
+    <string name="player_order_repeat_one">प्लेबैक क्रम: एक ही गाना बार-बार</string>
+    <string name="player_order_shuffle">प्लेबैक क्रम: बेतरतीब</string>
+    <string name="player_order_sequential">प्लेबैक क्रम: क्रमवार</string>
+    <string name="player_mode_repeat_one">एक ही गाना बार-बार</string>
+    <string name="player_mode_shuffle">बेतरतीब क्रम</string>
+    <string name="player_mode_sequential">क्रमवार चलाएँ</string>
+    <string name="player_list_loop_on">कतार दोहराव चालू</string>
+    <string name="player_list_loop_off">कतार दोहराव बंद</string>
+    <string name="player_repeat_queue">कतार दोहराएँ</string>
+    <string name="player_play_once">कतार एक बार चलाएँ</string>
+    <string name="player_timer_running">टाइमर (चालू)</string>
+    <string name="player_timer">टाइमर</string>
+    <string name="player_empty_queue">कतार खाली है</string>
+    <string name="player_move_to_top">शुरू में ले जाएँ</string>
+    <string name="player_remove_from_queue">कतार से हटाएँ</string>
+    <string name="player_cancel">रद्द करें</string>
+    <string name="player_timer_finish_track">आखिरी गाना पूरा चलाएँ</string>
+    <string name="player_timer_turn_off">टाइमर बंद करें</string>
+    <string name="player_unknown_track">अज्ञात गाना</string>
+    <string name="player_unknown_album">अज्ञात एल्बम</string>
+    <string name="player_unknown_artist">अज्ञात कलाकार</string>
+    <string name="player_untitled_playlist">अनाम प्लेलिस्ट</string>
+    <string name="player_artist">कलाकार</string>
+    <string name="player_play_next">कतार में अगले गाने के तौर पर जोड़ें</string>
+    <string name="player_remove_download">घड़ी से फ़ाइल हटाएँ</string>
+    <string name="player_save_offline">स्थानीय रूप से सहेजें</string>
+    <string name="player_remove_cache">कैश हटाएँ</string>
+    <string name="player_cache">गाना कैश करें</string>
+    <string name="player_track_details">गाने का विवरण</string>
+    <string name="player_confirm_remove_cache">कैश हटाएँ?</string>
+    <string name="player_confirm_remove_download">घड़ी से फ़ाइल हटाएँ?</string>
+    <string name="player_remove_cache_message">गाना घड़ी के कैश से हट जाएगा। अगली बार चलाने पर फिर कैश हो जाएगा</string>
+    <string name="player_remove_download_message">फ़ाइल घड़ी से हट जाएगी। ऑफ़लाइन सुनने के लिए इसे फिर घड़ी में सहेजें</string>
+    <string name="player_artwork_saved">कवर घड़ी पर सहेजा गया</string>
+    <string name="player_artwork_save_failed">कवर सहेजा नहीं जा सका</string>
+    <string name="player_artwork_save_gallery">कवर गैलरी में सहेजें</string>
+    <string name="player_artwork_download_original">मूल कवर डाउनलोड करें</string>
+    <string name="player_timer_status">%1$s में प्लेबैक रुकेगा (%2$s)</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s %2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="one">%1$d गाना</item>
+        <item quantity="other">%1$d गाने</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="one">%1$d एल्बम</item>
+        <item quantity="other">%1$d एल्बम</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="one">%1$d घंटा</item>
+        <item quantity="other">%1$d घंटे</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="one">%1$d मिनट</item>
+        <item quantity="other">%1$d मिनट</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="one">%1$d सेकंड</item>
+        <item quantity="other">%1$d सेकंड</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">आखिरी 30 सेकंड में धीरे-धीरे फ़ेड आउट</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">快取清單</string>
+    <string name="library_collection_download_title">要下載播放清單嗎？</string>
+    <string name="library_collection_cache_running">正在快取清單</string>
+    <string name="library_collection_cache_partial">已快取部分歌曲</string>
+    <string name="library_collection_cache_complete">已快取完整清單</string>
+    <string name="library_collection_cache_continue">繼續快取完整清單</string>
+    <string name="library_collection_cache_delete">刪除此清單的快取</string>
+    <string name="library_collection_cache_delete_title">要刪除此清單的快取嗎？</string>
+    <string name="library_collection_cache_pause_title">要暫停快取此清單嗎？</string>
+    <string name="library_collection_cache_incomplete">部分歌曲未能快取，請檢查網路和快取上限</string>
+    <string name="library_no_cached_playlists">沒有已快取的播放清單</string>
+</resources>

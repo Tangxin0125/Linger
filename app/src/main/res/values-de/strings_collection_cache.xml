@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">Liste zwischenspeichern</string>
+    <string name="library_collection_download_title">Playlist herunterladen?</string>
+    <string name="library_collection_cache_running">Liste wird zwischengespeichert</string>
+    <string name="library_collection_cache_partial">Einige Titel im Cache</string>
+    <string name="library_collection_cache_complete">Ganze Liste im Cache</string>
+    <string name="library_collection_cache_continue">Rest der Liste zwischenspeichern</string>
+    <string name="library_collection_cache_delete">Cache dieser Liste löschen</string>
+    <string name="library_collection_cache_delete_title">Cache dieser Liste löschen?</string>
+    <string name="library_collection_cache_pause_title">Zwischenspeichern der Liste pausieren?</string>
+    <string name="library_collection_cache_incomplete">Einige Titel konnten nicht zwischengespeichert werden. Verbindung und Cache-Limit prüfen</string>
+    <string name="library_no_cached_playlists">Keine Playlists im Cache</string>
+</resources>

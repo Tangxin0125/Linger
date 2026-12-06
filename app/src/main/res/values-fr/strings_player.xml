@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">Aucune lecture</string>
+    <string name="player_back">Retour</string>
+    <string name="player_guide_seek">Balayez vers l’intérieur depuis le bord de l’écran et tracez un cercle pour régler la position de lecture</string>
+    <string name="player_guide_exit">Balayez vers le haut depuis le bas de l’écran pour quitter le lecteur</string>
+    <string name="player_previous_track">Titre précédent</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_play">Lire</string>
+    <string name="player_next_track">Titre suivant</string>
+    <string name="player_queue">File d’attente</string>
+    <string name="player_remove_favorite">Retirer des favoris</string>
+    <string name="player_add_favorite">Ajouter aux favoris</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_order_repeat_one">Ordre de lecture : un titre en boucle</string>
+    <string name="player_order_shuffle">Ordre de lecture : aléatoire</string>
+    <string name="player_order_sequential">Ordre de lecture : séquentiel</string>
+    <string name="player_mode_repeat_one">Un titre en boucle</string>
+    <string name="player_mode_shuffle">Lecture aléatoire</string>
+    <string name="player_mode_sequential">Lecture dans l’ordre</string>
+    <string name="player_list_loop_on">File en boucle : oui</string>
+    <string name="player_list_loop_off">File en boucle : non</string>
+    <string name="player_repeat_queue">Répéter la file</string>
+    <string name="player_play_once">Lire la file une fois</string>
+    <string name="player_timer_running">Minuterie (active)</string>
+    <string name="player_timer">Minuterie</string>
+    <string name="player_empty_queue">File vide</string>
+    <string name="player_move_to_top">Placer en tête</string>
+    <string name="player_remove_from_queue">Retirer de la file</string>
+    <string name="player_cancel">Annuler</string>
+    <string name="player_timer_finish_track">Lire le dernier morceau en entier</string>
+    <string name="player_timer_turn_off">Désactiver la minuterie</string>
+    <string name="player_unknown_track">Titre inconnu</string>
+    <string name="player_unknown_album">Album inconnu</string>
+    <string name="player_unknown_artist">Artiste inconnu</string>
+    <string name="player_untitled_playlist">Playlist sans nom</string>
+    <string name="player_artist">Artiste</string>
+    <string name="player_play_next">Lire juste après</string>
+    <string name="player_remove_download">Supprimer le fichier local</string>
+    <string name="player_save_offline">Enregistrer localement</string>
+    <string name="player_remove_cache">Retirer du cache</string>
+    <string name="player_cache">Mettre le titre en cache</string>
+    <string name="player_track_details">Détails du titre</string>
+    <string name="player_confirm_remove_cache">Retirer du cache ?</string>
+    <string name="player_confirm_remove_download">Supprimer le fichier local ?</string>
+    <string name="player_remove_cache_message">Le titre sera retiré du cache de la montre, puis remis en cache à la prochaine lecture</string>
+    <string name="player_remove_download_message">Le fichier sera supprimé de la montre. Enregistrez-le à nouveau localement pour l’écouter hors ligne</string>
+    <string name="player_artwork_saved">Pochette enregistrée sur la montre</string>
+    <string name="player_artwork_save_failed">Impossible d’enregistrer la pochette</string>
+    <string name="player_artwork_save_gallery">Enregistrer la pochette dans la galerie</string>
+    <string name="player_artwork_download_original">Télécharger la pochette originale</string>
+    <string name="player_timer_status">Fin de la lecture dans %1$s (%2$s)</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s %2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="one">%1$d titre</item>
+        <item quantity="many">%1$d titres</item>
+        <item quantity="other">%1$d titres</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="one">%1$d album</item>
+        <item quantity="many">%1$d albums</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="one">%1$d heure</item>
+        <item quantity="many">%1$d heures</item>
+        <item quantity="other">%1$d heures</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="many">%1$d minutes</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="one">%1$d seconde</item>
+        <item quantity="many">%1$d secondes</item>
+        <item quantity="other">%1$d secondes</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">Fondu pendant les 30 dernières secondes</string>
+</resources>

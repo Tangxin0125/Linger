@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">Mettre la liste en cache</string>
+    <string name="library_collection_download_title">Télécharger la playlist ?</string>
+    <string name="library_collection_cache_running">Mise en cache de la liste…</string>
+    <string name="library_collection_cache_partial">Certains titres en cache</string>
+    <string name="library_collection_cache_complete">Liste entière en cache</string>
+    <string name="library_collection_cache_continue">Terminer la mise en cache de la liste</string>
+    <string name="library_collection_cache_delete">Supprimer le cache de la liste</string>
+    <string name="library_collection_cache_delete_title">Supprimer le cache de la liste ?</string>
+    <string name="library_collection_cache_pause_title">Mettre en pause la mise en cache de la liste ?</string>
+    <string name="library_collection_cache_incomplete">Certains titres n’ont pas pu être mis en cache. Vérifiez la connexion et la limite du cache</string>
+    <string name="library_no_cached_playlists">Aucune playlist en cache</string>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">设置</string>
+    <string name="settings_server">服务器</string>
+    <string name="settings_palette">配色</string>
+    <string name="settings_quality">音质</string>
+    <string name="settings_cache">缓存</string>
+    <string name="settings_home">首页</string>
+    <string name="settings_connected_primary">在线 · 主地址</string>
+    <string name="settings_connected_backup">在线 · 备用地址</string>
+    <string name="settings_connecting">连接中…</string>
+    <string name="settings_offline">离线</string>
+    <string name="settings_quality_subtitle">调整音质</string>
+    <string name="settings_cache_limit_summary">上限：%1$s</string>
+    <string name="settings_address">地址</string>
+    <string name="settings_backup_address">备用地址</string>
+    <string name="settings_primary_address">主地址</string>
+    <string name="settings_not_set">未设置</string>
+    <string name="settings_user">用户</string>
+    <string name="settings_status">状态</string>
+    <string name="settings_latency">延迟</string>
+    <string name="settings_server_version">版本</string>
+    <string name="settings_unknown">未知</string>
+    <string name="settings_admin">管理员</string>
+    <string name="settings_yes">是</string>
+    <string name="settings_no">否</string>
+    <string name="settings_library">音乐库</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d 毫秒</string>
+    <string name="settings_reconnect">重新连接</string>
+    <string name="settings_rechecked">已重新检测连接</string>
+    <string name="settings_edit_server">编辑服务器</string>
+    <string name="settings_quick_scan">快速扫描</string>
+    <string name="settings_full_scan">全库扫描</string>
+    <string name="settings_quick_scan_sent">已请求快速扫描</string>
+    <string name="settings_full_scan_sent">已请求全库扫描</string>
+    <string name="settings_scan_failed">无法请求扫描</string>
+    <string name="settings_logout">退出服务器</string>
+    <string name="settings_logout_title">退出服务器？</string>
+    <string name="settings_logout_message">将清除缓存的音频和封面，已下载歌曲会保留</string>
+    <string name="settings_target_play">播放</string>
+    <string name="settings_target_download">储存</string>
+    <string name="settings_bitrate">比特率</string>
+    <string name="settings_format">格式</string>
+    <string name="settings_download_note">内部存储：%1$s</string>
+    <string name="settings_quality_mismatch_warning">播放与缓存音质不同时，播放将加载两份音频文件，这会增大网络使用量</string>
+    <string name="settings_no_embedded_cover">无法嵌入封面</string>
+    <string name="settings_audio_cache">音频缓存</string>
+    <string name="settings_artwork_cache">封面缓存</string>
+    <string name="settings_total_cache">全部缓存</string>
+    <string name="settings_cache_streams">缓存播放过的音乐</string>
+    <string name="settings_cache_limit">缓存上限</string>
+    <string name="settings_view_cleanup">清理状态</string>
+    <string name="settings_clear_audio">清除音频缓存</string>
+    <string name="settings_clear_artwork">清除图像缓存</string>
+    <string name="settings_clear_audio_title">清除音频缓存？</string>
+    <string name="settings_clear_artwork_title">清除图像缓存？</string>
+    <string name="settings_clear_audio_message">仅清除播放缓存和手动缓存的音频，已下载歌曲会保留</string>
+    <string name="settings_cleanup_running">正在清理缓存…</string>
+    <string name="settings_cleanup_success">缓存已清理</string>
+    <string name="settings_cleanup_failed">缓存清理失败</string>
+    <string name="settings_cleanup_idle">没有清理任务</string>
+    <string name="settings_back_to_cache">返回缓存设置</string>
+    <string name="settings_size_gb">%1$d GB</string>
+    <string name="settings_size_mb">%1$d MB</string>
+    <string name="settings_size_gb_decimal">%1$.2f GB</string>
+    <string name="settings_size_mb_decimal">%1$.1f MB</string>
+    <string name="settings_size_kb">%1$.0f KB</string>
+    <string name="settings_size_bytes">%1$d B</string>
+    <string name="settings_home_sections">首页分区</string>
+    <string name="settings_home_keep_one">至少保留一个</string>
+    <string name="settings_home_keep_one_toast">至少保留一个首页分区</string>
+    <string name="settings_drag_to_reorder">拖动排序</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="other">%1$d 个分区</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="other">%1$d 首歌曲</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="other">%1$d 张专辑</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="other">%1$d 位艺人</item>
+    </plurals>
+    <string name="settings_player">播放器</string>
+    <string name="settings_player_subtitle">调整播放器行为</string>
+    <string name="settings_soft_listening">柔和聆听</string>
+    <string name="settings_soft_listening_description">降低高频细节与声音锐度，在聆听时减弱音频的刺激</string>
+</resources>

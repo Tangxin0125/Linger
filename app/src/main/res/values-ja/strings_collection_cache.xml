@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">リストをキャッシュ</string>
+    <string name="library_collection_download_title">プレイリストをダウンロードしますか？</string>
+    <string name="library_collection_cache_running">リストをキャッシュ中</string>
+    <string name="library_collection_cache_partial">一部の曲をキャッシュ済み</string>
+    <string name="library_collection_cache_complete">リスト全体をキャッシュ済み</string>
+    <string name="library_collection_cache_continue">リスト全体のダウンロードを続ける</string>
+    <string name="library_collection_cache_delete">このリストのキャッシュを削除</string>
+    <string name="library_collection_cache_delete_title">このリストのキャッシュを削除しますか？</string>
+    <string name="library_collection_cache_pause_title">このリストのキャッシュを一時停止しますか？</string>
+    <string name="library_collection_cache_incomplete">一部の曲をキャッシュできませんでした。ネットワークとキャッシュ上限を確認してください</string>
+    <string name="library_no_cached_playlists">キャッシュ済みのプレイリストはありません</string>
+</resources>

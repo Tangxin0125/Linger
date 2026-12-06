@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">再生中の曲はありません</string>
+    <string name="player_back">戻る</string>
+    <string name="player_guide_seek">画面の端から内側にスワイプして円を描くと、再生位置を調整できます</string>
+    <string name="player_guide_exit">画面の下端から上にスワイプすると、プレーヤーを閉じられます</string>
+    <string name="player_previous_track">前の曲</string>
+    <string name="player_pause">一時停止</string>
+    <string name="player_play">再生</string>
+    <string name="player_next_track">次の曲</string>
+    <string name="player_queue">再生キュー</string>
+    <string name="player_remove_favorite">お気に入りから削除</string>
+    <string name="player_add_favorite">お気に入りに追加</string>
+    <string name="player_volume">音量</string>
+    <string name="player_order_repeat_one">再生順：1曲リピート</string>
+    <string name="player_order_shuffle">再生順：シャッフル再生</string>
+    <string name="player_order_sequential">再生順：順番に再生</string>
+    <string name="player_mode_repeat_one">1曲リピート</string>
+    <string name="player_mode_shuffle">シャッフル再生</string>
+    <string name="player_mode_sequential">順番に再生</string>
+    <string name="player_list_loop_on">"リストのリピート   オン"</string>
+    <string name="player_list_loop_off">"リストのリピート   オフ"</string>
+    <string name="player_repeat_queue">キューをリピート</string>
+    <string name="player_play_once">キューを1回だけ再生</string>
+    <string name="player_timer_running">タイマー（作動中）</string>
+    <string name="player_timer">タイマー</string>
+    <string name="player_empty_queue">再生キューは空です</string>
+    <string name="player_move_to_top">先頭に移動</string>
+    <string name="player_remove_from_queue">キューから削除</string>
+    <string name="player_cancel">キャンセル</string>
+    <string name="player_timer_finish_track">最後の曲を最後まで再生</string>
+    <string name="player_timer_turn_off">タイマーをオフにする</string>
+    <string name="player_unknown_track">不明な曲</string>
+    <string name="player_unknown_album">不明なアルバム</string>
+    <string name="player_unknown_artist">不明なアーティスト</string>
+    <string name="player_untitled_playlist">名前のないプレイリスト</string>
+    <string name="player_artist">アーティスト</string>
+    <string name="player_play_next">次の曲として再生</string>
+    <string name="player_remove_download">ローカルファイルを削除</string>
+    <string name="player_save_offline">ローカルに保存</string>
+    <string name="player_remove_cache">キャッシュを削除</string>
+    <string name="player_cache">曲をキャッシュ</string>
+    <string name="player_track_details">曲の詳細</string>
+    <string name="player_confirm_remove_cache">キャッシュを削除しますか？</string>
+    <string name="player_confirm_remove_download">ローカルファイルを削除しますか？</string>
+    <string name="player_remove_cache_message">ウォッチのキャッシュが削除されます。次回の再生時に再度キャッシュされます</string>
+    <string name="player_remove_download_message">ファイルがウォッチから削除されます。オフラインで再生するには、もう一度保存してください</string>
+    <string name="player_artwork_saved">ジャケット画像をウォッチに保存しました</string>
+    <string name="player_artwork_save_failed">ジャケット画像を保存できません</string>
+    <string name="player_artwork_save_gallery">ジャケット画像をギャラリーに保存</string>
+    <string name="player_artwork_download_original">元のジャケット画像をダウンロード</string>
+    <string name="player_timer_status">%1$s後に再生を停止（%2$s）</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s%2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="other">%1$d曲</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="other">アルバム%1$d枚</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="other">%1$d時間</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="other">%1$d分</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">最後の30秒でフェードアウト</string>
+</resources>

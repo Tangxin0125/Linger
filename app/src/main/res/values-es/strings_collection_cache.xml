@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">Guardar lista en caché</string>
+    <string name="library_collection_download_title">¿Descargar la lista de reproducción?</string>
+    <string name="library_collection_cache_running">Guardando lista en caché</string>
+    <string name="library_collection_cache_partial">Algunas canciones en caché</string>
+    <string name="library_collection_cache_complete">Lista completa en caché</string>
+    <string name="library_collection_cache_continue">Terminar de guardar la lista en caché</string>
+    <string name="library_collection_cache_delete">Borrar caché de esta lista</string>
+    <string name="library_collection_cache_delete_title">¿Borrar la caché de esta lista?</string>
+    <string name="library_collection_cache_pause_title">¿Pausar el guardado de esta lista en caché?</string>
+    <string name="library_collection_cache_incomplete">No se pudieron guardar algunas canciones en caché. Revisa la conexión y el límite de caché</string>
+    <string name="library_no_cached_playlists">No hay listas de reproducción en caché</string>
+</resources>

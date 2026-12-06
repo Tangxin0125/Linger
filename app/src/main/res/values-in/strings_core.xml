@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">Bahasa</string>
+    <string name="language_system">Bahasa sistem</string>
+    <string name="status_signing_out">Sedang keluar dari server…</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_confirm">Konfirmasi</string>
+    <string name="action_back_to_top">Kembali ke atas</string>
+    <string name="action_finish_reorder">Selesai mengubah urutan</string>
+    <string name="action_reorder">Ubah urutan</string>
+    <string name="action_sort_order">Urutan: %s</string>
+    <string name="quality_original">Asli</string>
+    <string name="section_favorites">Lagu favorit</string>
+    <string name="section_playlists">Daftar putar</string>
+    <string name="section_cached">Lagu di cache</string>
+    <string name="section_downloaded">Lagu tersimpan</string>
+    <string name="section_songs">Lagu</string>
+    <string name="section_albums">Album</string>
+    <string name="section_artists">Artis</string>
+    <string name="section_genres">Genre</string>
+    <string name="palette_indigo">Nila</string>
+    <string name="palette_teal">Hijau kebiruan</string>
+    <string name="palette_rose">Merah muda pekat</string>
+    <string name="palette_amber">Ambar</string>
+    <string name="palette_violet">Ungu</string>
+    <string name="palette_forest">Hijau hutan</string>
+    <string name="palette_jasmine">Melati</string>
+    <string name="bitrate_128">128 kbps</string>
+    <string name="bitrate_256">256 kbps</string>
+    <string name="bitrate_320">320 kbps</string>
+</resources>

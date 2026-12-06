@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_server">Сервер</string>
+    <string name="settings_palette">Цветовая схема</string>
+    <string name="settings_quality">Качество звука</string>
+    <string name="settings_cache">Кэш</string>
+    <string name="settings_home">Главная</string>
+    <string name="settings_connected_primary">В сети · Основной адрес</string>
+    <string name="settings_connected_backup">В сети · Резервный адрес</string>
+    <string name="settings_connecting">Подключение…</string>
+    <string name="settings_offline">Не в сети</string>
+    <string name="settings_quality_subtitle">Настроить качество звука</string>
+    <string name="settings_cache_limit_summary">Лимит: %1$s</string>
+    <string name="settings_address">Адрес</string>
+    <string name="settings_backup_address">Резервный адрес</string>
+    <string name="settings_primary_address">Основной адрес</string>
+    <string name="settings_not_set">Не задан</string>
+    <string name="settings_user">Пользователь</string>
+    <string name="settings_status">Статус</string>
+    <string name="settings_latency">Задержка</string>
+    <string name="settings_server_version">Версия</string>
+    <string name="settings_unknown">Неизвестна</string>
+    <string name="settings_admin">Админ</string>
+    <string name="settings_yes">Да</string>
+    <string name="settings_no">Нет</string>
+    <string name="settings_library">Музыкальная библиотека</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d мс</string>
+    <string name="settings_reconnect">Переподключиться</string>
+    <string name="settings_rechecked">Соединение проверено повторно</string>
+    <string name="settings_edit_server">Изменить сервер</string>
+    <string name="settings_quick_scan">Быстрое сканирование</string>
+    <string name="settings_full_scan">Полное сканирование</string>
+    <string name="settings_quick_scan_sent">Запрошено быстрое сканирование</string>
+    <string name="settings_full_scan_sent">Запрошено сканирование всей медиатеки</string>
+    <string name="settings_scan_failed">Не удалось запросить сканирование</string>
+    <string name="settings_logout">Выйти с сервера</string>
+    <string name="settings_logout_title">Выйти с сервера?</string>
+    <string name="settings_logout_message">Аудио и обложки из кэша будут удалены. Скачанные треки сохранятся</string>
+    <string name="settings_target_play">Воспроизведение</string>
+    <string name="settings_target_download">Сохранить</string>
+    <string name="settings_bitrate">Битрейт</string>
+    <string name="settings_format">Формат</string>
+    <string name="settings_download_note">Внутренняя память: %1$s</string>
+    <string name="settings_quality_mismatch_warning">Если качество воспроизведения и качество кэша различаются, при воспроизведении загрузятся два аудиофайла. Это увеличит расход трафика</string>
+    <string name="settings_no_embedded_cover">Нельзя встроить обложку</string>
+    <string name="settings_audio_cache">Кэш аудио</string>
+    <string name="settings_artwork_cache">Кэш обложек</string>
+    <string name="settings_total_cache">Всего в кэше</string>
+    <string name="settings_cache_streams">Кэшировать прослушанную музыку</string>
+    <string name="settings_cache_limit">Лимит кэша</string>
+    <string name="settings_view_cleanup">Статус очистки</string>
+    <string name="settings_clear_audio">Очистить кэш аудио</string>
+    <string name="settings_clear_artwork">Очистить кэш изображений</string>
+    <string name="settings_clear_audio_title">Очистить кэш аудио?</string>
+    <string name="settings_clear_artwork_title">Очистить кэш изображений?</string>
+    <string name="settings_clear_audio_message">Удалится только аудио, кэшированное при воспроизведении или вручную. Скачанные треки сохранятся</string>
+    <string name="settings_cleanup_running">Очистка кэша…</string>
+    <string name="settings_cleanup_success">Кэш очищен</string>
+    <string name="settings_cleanup_failed">Не удалось очистить кэш</string>
+    <string name="settings_cleanup_idle">Нет задач очистки</string>
+    <string name="settings_back_to_cache">Назад к настройкам кэша</string>
+    <string name="settings_size_gb">%1$d ГБ</string>
+    <string name="settings_size_mb">%1$d МБ</string>
+    <string name="settings_size_gb_decimal">%1$.2f ГБ</string>
+    <string name="settings_size_mb_decimal">%1$.1f МБ</string>
+    <string name="settings_size_kb">%1$.0f КБ</string>
+    <string name="settings_size_bytes">%1$d Б</string>
+    <string name="settings_home_sections">Разделы главной</string>
+    <string name="settings_home_keep_one">Оставьте хотя бы один</string>
+    <string name="settings_home_keep_one_toast">Оставьте хотя бы один раздел на главной</string>
+    <string name="settings_drag_to_reorder">Перетащите для смены порядка</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="one">%1$d раздел</item>
+        <item quantity="few">%1$d раздела</item>
+        <item quantity="many">%1$d разделов</item>
+        <item quantity="other">%1$d раздела</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="one">%1$d трек</item>
+        <item quantity="few">%1$d трека</item>
+        <item quantity="many">%1$d треков</item>
+        <item quantity="other">%1$d трека</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="one">%1$d альбом</item>
+        <item quantity="few">%1$d альбома</item>
+        <item quantity="many">%1$d альбомов</item>
+        <item quantity="other">%1$d альбома</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="one">%1$d исполнитель</item>
+        <item quantity="few">%1$d исполнителя</item>
+        <item quantity="many">%1$d исполнителей</item>
+        <item quantity="other">%1$d исполнителя</item>
+    </plurals>
+    <string name="settings_player">Проигрыватель</string>
+    <string name="settings_player_subtitle">Настроить поведение проигрывателя</string>
+    <string name="settings_soft_listening">Мягкое прослушивание</string>
+    <string name="settings_soft_listening_description">Уменьшает высокочастотные детали и резкость звука, чтобы прослушивание было менее раздражающим</string>
+</resources>

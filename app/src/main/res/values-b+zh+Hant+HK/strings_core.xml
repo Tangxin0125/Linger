@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">語言</string>
+    <string name="language_system">跟隨系統</string>
+    <string name="status_signing_out">正在登出…</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">確定</string>
+    <string name="action_back_to_top">返回頂部</string>
+    <string name="action_finish_reorder">完成排序</string>
+    <string name="action_reorder">排序</string>
+    <string name="action_sort_order">排序：%s</string>
+    <string name="quality_original">原始</string>
+    <string name="section_favorites">喜愛歌曲</string>
+    <string name="section_playlists">播放清單</string>
+    <string name="section_cached">已快取歌曲</string>
+    <string name="section_downloaded">已儲存歌曲</string>
+    <string name="section_songs">歌曲</string>
+    <string name="section_albums">專輯</string>
+    <string name="section_artists">藝人</string>
+    <string name="section_genres">曲風</string>
+    <string name="palette_indigo">靛藍</string>
+    <string name="palette_teal">青綠</string>
+    <string name="palette_rose">玫紅</string>
+    <string name="palette_amber">琥珀</string>
+    <string name="palette_violet">紫羅蘭</string>
+    <string name="palette_forest">森綠</string>
+    <string name="palette_jasmine">茉莉</string>
+    <string name="bitrate_128">128 kbps</string>
+    <string name="bitrate_256">256 kbps</string>
+    <string name="bitrate_320">320 kbps</string>
+</resources>

@@ -1,0 +1,6 @@
+Lcom/linger/wear/**;
+Landroidx/compose/runtime/**;
+Landroidx/compose/ui/platform/**;
+Landroidx/compose/foundation/lazy/**;
+Landroidx/wear/compose/material3/**;
+Landroidx/wear/compose/foundation/lazy/**;

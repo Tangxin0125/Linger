@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">তালিকা ক্যাশে রাখুন</string>
+    <string name="library_collection_download_title">প্লেলিস্ট ডাউনলোড করবেন?</string>
+    <string name="library_collection_cache_running">তালিকা ক্যাশে রাখা হচ্ছে</string>
+    <string name="library_collection_cache_partial">কিছু গান ক্যাশে আছে</string>
+    <string name="library_collection_cache_complete">পুরো তালিকা ক্যাশে আছে</string>
+    <string name="library_collection_cache_continue">পুরো তালিকা ক্যাশে রাখা চালিয়ে যান</string>
+    <string name="library_collection_cache_delete">এই তালিকার ক্যাশ মুছুন</string>
+    <string name="library_collection_cache_delete_title">এই তালিকার ক্যাশ মুছবেন?</string>
+    <string name="library_collection_cache_pause_title">এই তালিকা ক্যাশে রাখা সাময়িকভাবে বন্ধ করবেন?</string>
+    <string name="library_collection_cache_incomplete">কিছু গান ক্যাশে রাখা যায়নি। নেটওয়ার্ক সংযোগ ও ক্যাশের সীমা পরীক্ষা করুন</string>
+    <string name="library_no_cached_playlists">ক্যাশে কোনো প্লেলিস্ট নেই</string>
+</resources>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">Album</string>
+    <string name="library_artists">Artis</string>
+    <string name="library_genres">Genre</string>
+    <string name="library_playlists">Daftar putar</string>
+    <string name="library_songs">Lagu</string>
+    <string name="library_album">Album</string>
+    <string name="library_artist">Artis</string>
+    <string name="library_genre">Genre</string>
+    <string name="library_search">Cari</string>
+    <string name="library_settings">Setelan</string>
+    <string name="library_offline">Anda sedang offline</string>
+    <string name="library_catalog_needs_server">Hubungkan ke server untuk menelusuri koleksi</string>
+    <string name="library_loading">Memuat…</string>
+    <string name="library_loading_albums">Memuat album</string>
+    <string name="library_loading_artists">Memuat artis</string>
+    <string name="library_loading_genres">Memuat genre</string>
+    <string name="library_loading_playlists">Memuat playlist</string>
+    <string name="library_loading_songs">Memuat lagu</string>
+    <string name="library_loading_local_songs">Memuat lagu lokal</string>
+    <string name="library_sort_by">Urutkan menurut</string>
+    <string name="library_sort_albums">Urutkan album</string>
+    <string name="library_sort_artists">Urutkan artis</string>
+    <string name="library_sort_genres">Urutkan genre</string>
+    <string name="library_sort_name">Nama</string>
+    <string name="library_sort_title">Judul lagu</string>
+    <string name="library_sort_year">Tahun</string>
+    <string name="library_sort_added">Waktu ditambahkan</string>
+    <string name="library_sort_album_count">Jumlah album</string>
+    <string name="library_sort_song_count">Jumlah lagu</string>
+    <string name="library_sorted_by">Diurutkan menurut: %1$s</string>
+    <string name="library_retry">Coba lagi</string>
+    <string name="library_retry_later">Coba lagi nanti</string>
+    <string name="library_load_retry">Gagal memuat · Coba lagi</string>
+    <string name="library_no_songs">Belum ada lagu di sini</string>
+    <string name="library_no_local_category_songs">Tak ada lagu lokal di kategori ini</string>
+    <string name="library_album_load_error">Album gagal dimuat</string>
+    <string name="library_play">Putar</string>
+    <string name="library_shuffle">Putar acak</string>
+    <string name="library_view_artist">Lihat artis</string>
+    <string name="library_artist_needs_server">Hubungkan ke server untuk melihat detail artis</string>
+    <string name="library_no_cached_genre_songs">Tidak ada lagu genre ini di cache</string>
+    <string name="library_no_genre_songs">Tidak ada lagu dalam genre ini</string>
+    <string name="library_playlist_load_error">Daftar putar gagal dimuat</string>
+    <string name="library_playlists_need_server">Hubungkan ke server untuk melihat daftar putar</string>
+    <string name="library_song_details">Detail lagu</string>
+    <string name="library_song_read_error">Data lagu tidak bisa dibaca</string>
+    <string name="library_song_missing">File atau entri lagu sudah tidak ada</string>
+    <string name="library_unknown">Tidak diketahui</string>
+    <string name="library_unknown_album">Album tidak dikenal</string>
+    <string name="library_unknown_artist">Artis tidak dikenal</string>
+    <string name="library_unknown_song">Lagu tidak dikenal</string>
+    <string name="library_album_artist">Artis album</string>
+    <string name="library_track_number">No. trek</string>
+    <string name="library_disc_number">No. cakram</string>
+    <string name="library_file_format">Format file</string>
+    <string name="library_original_format">Format asli</string>
+    <string name="library_bitrate">Laju bit</string>
+    <string name="library_bit_depth">Kedalaman bit</string>
+    <string name="library_file_size">Ukuran file</string>
+    <string name="library_duration">Durasi</string>
+    <string name="library_downloaded">Lagu unduhan</string>
+    <string name="library_loading_downloaded">Memuat lagu unduhan</string>
+    <string name="library_downloaded_read_error">Lagu unduhan tidak bisa dibaca</string>
+    <string name="library_no_downloaded">Tidak ada lagu yang diunduh</string>
+    <string name="library_cancel_download">Batalkan unduhan?</string>
+    <string name="library_cached">Lagu di cache</string>
+    <string name="library_loading_cached">Memuat lagu di cache</string>
+    <string name="library_no_cached">Tidak ada lagu di cache</string>
+    <string name="library_favorites">Lagu favorit</string>
+    <string name="library_syncing">Menyinkronkan</string>
+    <string name="library_sync_failed">Sinkronisasi gagal</string>
+    <string name="library_loading_favorites">Memuat lagu favorit</string>
+    <string name="library_no_favorites">Belum ada lagu favorit</string>
+    <string name="library_no_cached_favorites">Tidak ada lagu favorit di cache</string>
+    <string name="library_deleted">Dihapus</string>
+    <string name="library_deleted_download">File lokal dihapus</string>
+    <string name="library_deleted_cache">Cache dihapus</string>
+    <string name="library_plays_next">Diputar berikutnya</string>
+    <string name="library_tab_songs">Lagu</string>
+    <string name="library_tab_albums">Album</string>
+    <string name="library_tab_artists">Artis</string>
+    <string name="library_search_songs">Cari lagu</string>
+    <string name="library_search_albums">Cari album</string>
+    <string name="library_search_artists">Cari artis</string>
+    <string name="library_search_failed">Pencarian gagal. Coba lagi nanti</string>
+    <string name="library_searching">Mencari…</string>
+    <string name="library_search_offline">Offline · Hanya mencari konten di jam tangan</string>
+    <string name="library_search_no_results">Tidak ada hasil</string>
+    <string name="library_home_offline">Offline · Hanya konten di jam tangan yang ditampilkan</string>
+    <string name="library_kbps">%1$d kbps</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="other">%1$d lagu</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="other">%1$d album</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="other">%1$d artis</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="other">%1$d genre</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="other">%1$d daftar putar</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="other">Offline · %1$d lagu</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="other">%1$d sedang diunduh</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="other">%1$d bit</item>
+    </plurals>
+</resources>

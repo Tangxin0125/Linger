@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">Albums</string>
+    <string name="library_artists">Artists</string>
+    <string name="library_genres">Genres</string>
+    <string name="library_playlists">Playlists</string>
+    <string name="library_songs">Songs</string>
+    <string name="library_album">Album</string>
+    <string name="library_artist">Artist</string>
+    <string name="library_genre">Genre</string>
+    <string name="library_search">Search</string>
+    <string name="library_settings">Settings</string>
+    <string name="library_offline">You’re offline</string>
+    <string name="library_catalog_needs_server">Connect to the server to browse</string>
+    <string name="library_loading">Loading…</string>
+    <string name="library_loading_albums">Loading albums</string>
+    <string name="library_loading_artists">Loading artists</string>
+    <string name="library_loading_genres">Loading genres</string>
+    <string name="library_loading_playlists">Loading playlists</string>
+    <string name="library_loading_songs">Loading songs</string>
+    <string name="library_loading_local_songs">Loading local songs</string>
+    <string name="library_sort_by">Sort by</string>
+    <string name="library_sort_albums">Sort albums</string>
+    <string name="library_sort_artists">Sort artists</string>
+    <string name="library_sort_genres">Sort genres</string>
+    <string name="library_sort_name">Name</string>
+    <string name="library_sort_title">Song title</string>
+    <string name="library_sort_year">Year</string>
+    <string name="library_sort_added">Date added</string>
+    <string name="library_sort_album_count">Album count</string>
+    <string name="library_sort_song_count">Song count</string>
+    <string name="library_sorted_by">Sorted by: %1$s</string>
+    <string name="library_retry">Retry</string>
+    <string name="library_retry_later">Try again later</string>
+    <string name="library_load_retry">Couldn’t load · Retry</string>
+    <string name="library_no_songs">No songs here yet</string>
+    <string name="library_no_local_category_songs">No local songs in this category</string>
+    <string name="library_album_load_error">Can’t load album</string>
+    <string name="library_play">Play</string>
+    <string name="library_shuffle">Shuffle</string>
+    <string name="library_view_artist">View artist</string>
+    <string name="library_artist_needs_server">Connect to the server to view artist details</string>
+    <string name="library_no_cached_genre_songs">No cached songs in this genre</string>
+    <string name="library_no_genre_songs">No songs in this genre</string>
+    <string name="library_playlist_load_error">Can’t load playlist</string>
+    <string name="library_playlists_need_server">Connect to the server to view playlists</string>
+    <string name="library_song_details">Song details</string>
+    <string name="library_song_read_error">Can’t read song</string>
+    <string name="library_song_missing">The file or song record no longer exists</string>
+    <string name="library_unknown">Unknown</string>
+    <string name="library_unknown_album">Unknown album</string>
+    <string name="library_unknown_artist">Unknown artist</string>
+    <string name="library_unknown_song">Unknown song</string>
+    <string name="library_album_artist">Album artist</string>
+    <string name="library_track_number">Track no.</string>
+    <string name="library_disc_number">Disc no.</string>
+    <string name="library_file_format">File format</string>
+    <string name="library_original_format">Original format</string>
+    <string name="library_bitrate">Bitrate</string>
+    <string name="library_bit_depth">Bit depth</string>
+    <string name="library_file_size">File size</string>
+    <string name="library_duration">Duration</string>
+    <string name="library_downloaded">Downloaded songs</string>
+    <string name="library_loading_downloaded">Loading downloaded songs</string>
+    <string name="library_downloaded_read_error">Can’t read downloaded songs</string>
+    <string name="library_no_downloaded">No downloaded songs</string>
+    <string name="library_cancel_download">Cancel download?</string>
+    <string name="library_cached">Cached songs</string>
+    <string name="library_loading_cached">Loading cached songs</string>
+    <string name="library_no_cached">No cached songs</string>
+    <string name="library_favorites">Favorites</string>
+    <string name="library_syncing">Syncing</string>
+    <string name="library_sync_failed">Sync failed</string>
+    <string name="library_loading_favorites">Loading favorites</string>
+    <string name="library_no_favorites">No favorites yet</string>
+    <string name="library_no_cached_favorites">No favorites in cache</string>
+    <string name="library_deleted">Deleted</string>
+    <string name="library_deleted_download">Local file deleted</string>
+    <string name="library_deleted_cache">Removed from cache</string>
+    <string name="library_plays_next">Queued to play next</string>
+    <string name="library_tab_songs">Songs</string>
+    <string name="library_tab_albums">Albums</string>
+    <string name="library_tab_artists">Artists</string>
+    <string name="library_search_songs">Search songs</string>
+    <string name="library_search_albums">Search albums</string>
+    <string name="library_search_artists">Search artists</string>
+    <string name="library_search_failed">Search failed. Try again later</string>
+    <string name="library_searching">Searching…</string>
+    <string name="library_search_offline">Offline · Only searches local content</string>
+    <string name="library_search_no_results">No results</string>
+    <string name="library_home_offline">Offline · Local content only</string>
+    <string name="library_kbps">%1$d kbps</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="one">%1$d artist</item>
+        <item quantity="other">%1$d artists</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="one">%1$d genre</item>
+        <item quantity="other">%1$d genres</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="one">%1$d playlist</item>
+        <item quantity="other">%1$d playlists</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="one">Offline · %1$d song</item>
+        <item quantity="other">Offline · %1$d songs</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="one">%1$d downloading</item>
+        <item quantity="other">%1$d downloading</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="one">%1$d bit</item>
+        <item quantity="other">%1$d bits</item>
+    </plurals>
+</resources>

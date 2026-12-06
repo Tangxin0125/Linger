@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">アルバム</string>
+    <string name="library_artists">アーティスト</string>
+    <string name="library_genres">ジャンル</string>
+    <string name="library_playlists">プレイリスト</string>
+    <string name="library_songs">曲</string>
+    <string name="library_album">アルバム</string>
+    <string name="library_artist">アーティスト</string>
+    <string name="library_genre">ジャンル</string>
+    <string name="library_search">検索</string>
+    <string name="library_settings">設定</string>
+    <string name="library_offline">現在オフラインです</string>
+    <string name="library_catalog_needs_server">サーバーに接続すると閲覧できます</string>
+    <string name="library_loading">読み込み中…</string>
+    <string name="library_loading_albums">アルバムを読み込み中</string>
+    <string name="library_loading_artists">アーティストを読み込み中</string>
+    <string name="library_loading_genres">ジャンルを読み込み中</string>
+    <string name="library_loading_playlists">プレイリストを読み込み中</string>
+    <string name="library_loading_songs">曲を読み込み中</string>
+    <string name="library_loading_local_songs">ローカルの曲を読み込み中</string>
+    <string name="library_sort_by">並べ替え方法</string>
+    <string name="library_sort_albums">アルバムの並べ替え</string>
+    <string name="library_sort_artists">アーティストの並べ替え</string>
+    <string name="library_sort_genres">ジャンルの並べ替え</string>
+    <string name="library_sort_name">名前</string>
+    <string name="library_sort_title">曲名</string>
+    <string name="library_sort_year">年</string>
+    <string name="library_sort_added">追加日時</string>
+    <string name="library_sort_album_count">アルバム数</string>
+    <string name="library_sort_song_count">曲数</string>
+    <string name="library_sorted_by">並べ替え：%1$s</string>
+    <string name="library_retry">再試行</string>
+    <string name="library_retry_later">しばらくしてから再試行してください</string>
+    <string name="library_load_retry">読み込みに失敗 · 再試行</string>
+    <string name="library_no_songs">ここにはまだ曲がありません</string>
+    <string name="library_no_local_category_songs">このカテゴリにはローカルの曲がありません</string>
+    <string name="library_album_load_error">アルバムを読み込めません</string>
+    <string name="library_play">再生</string>
+    <string name="library_shuffle">シャッフル再生</string>
+    <string name="library_view_artist">アーティストを表示</string>
+    <string name="library_artist_needs_server">サーバーに接続するとアーティストの詳細を表示できます</string>
+    <string name="library_no_cached_genre_songs">このジャンルにはキャッシュ済みの曲がありません</string>
+    <string name="library_no_genre_songs">このジャンルには曲がありません</string>
+    <string name="library_playlist_load_error">プレイリストを読み込めません</string>
+    <string name="library_playlists_need_server">サーバーに接続するとプレイリストを表示できます</string>
+    <string name="library_song_details">曲の詳細</string>
+    <string name="library_song_read_error">曲を読み込めません</string>
+    <string name="library_song_missing">ファイルまたは曲のデータがなくなっています</string>
+    <string name="library_unknown">不明</string>
+    <string name="library_unknown_album">不明なアルバム</string>
+    <string name="library_unknown_artist">不明なアーティスト</string>
+    <string name="library_unknown_song">不明な曲</string>
+    <string name="library_album_artist">アルバムアーティスト</string>
+    <string name="library_track_number">トラック番号</string>
+    <string name="library_disc_number">ディスク番号</string>
+    <string name="library_file_format">ファイル形式</string>
+    <string name="library_original_format">元の形式</string>
+    <string name="library_bitrate">ビットレート</string>
+    <string name="library_bit_depth">ビット深度</string>
+    <string name="library_file_size">ファイルサイズ</string>
+    <string name="library_duration">長さ</string>
+    <string name="library_downloaded">ダウンロード済みの曲</string>
+    <string name="library_loading_downloaded">ダウンロード済みの曲を読み込み中</string>
+    <string name="library_downloaded_read_error">ダウンロード済みの曲を読み込めません</string>
+    <string name="library_no_downloaded">ダウンロード済みの曲はまだありません</string>
+    <string name="library_cancel_download">ダウンロードをキャンセルしますか？</string>
+    <string name="library_cached">キャッシュ済みの曲</string>
+    <string name="library_loading_cached">キャッシュ済みの曲を読み込み中</string>
+    <string name="library_no_cached">キャッシュ済みの曲はまだありません</string>
+    <string name="library_favorites">お気に入りの曲</string>
+    <string name="library_syncing">同期中</string>
+    <string name="library_sync_failed">同期に失敗</string>
+    <string name="library_loading_favorites">お気に入りの曲を読み込み中</string>
+    <string name="library_no_favorites">お気に入りの曲はまだありません</string>
+    <string name="library_no_cached_favorites">キャッシュ済みのお気に入りの曲がありません</string>
+    <string name="library_deleted">削除しました</string>
+    <string name="library_deleted_download">ローカルファイルを削除しました</string>
+    <string name="library_deleted_cache">キャッシュを削除しました</string>
+    <string name="library_plays_next">次の曲として再生します</string>
+    <string name="library_tab_songs">曲</string>
+    <string name="library_tab_albums">アルバム</string>
+    <string name="library_tab_artists">アーティスト</string>
+    <string name="library_search_songs">曲を検索</string>
+    <string name="library_search_albums">アルバムを検索</string>
+    <string name="library_search_artists">アーティストを検索</string>
+    <string name="library_search_failed">検索に失敗しました。しばらくしてから再試行してください</string>
+    <string name="library_searching">検索中…</string>
+    <string name="library_search_offline">オフライン · この端末内のみ検索</string>
+    <string name="library_search_no_results">結果が見つかりませんでした</string>
+    <string name="library_home_offline">オフライン · この端末内の項目のみ表示</string>
+    <string name="library_kbps">%1$d kbps</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="other">%1$d曲</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="other">アルバム%1$d枚</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="other">アーティスト%1$d組</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="other">%1$d種類のジャンル</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="other">プレイリスト%1$d件</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="other">オフライン · %1$d曲</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="other">%1$d件ダウンロード中</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="other">%1$dビット</item>
+    </plurals>
+</resources>

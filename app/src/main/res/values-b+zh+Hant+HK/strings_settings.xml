@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">設定</string>
+    <string name="settings_server">伺服器</string>
+    <string name="settings_palette">配色</string>
+    <string name="settings_quality">音質</string>
+    <string name="settings_cache">快取</string>
+    <string name="settings_home">首頁</string>
+    <string name="settings_connected_primary">已連線 · 主要地址</string>
+    <string name="settings_connected_backup">已連線 · 後備地址</string>
+    <string name="settings_connecting">連線中…</string>
+    <string name="settings_offline">離線</string>
+    <string name="settings_quality_subtitle">調整音質</string>
+    <string name="settings_cache_limit_summary">上限：%1$s</string>
+    <string name="settings_address">地址</string>
+    <string name="settings_backup_address">後備地址</string>
+    <string name="settings_primary_address">主要地址</string>
+    <string name="settings_not_set">未設定</string>
+    <string name="settings_user">用戶</string>
+    <string name="settings_status">狀態</string>
+    <string name="settings_latency">延遲</string>
+    <string name="settings_server_version">版本</string>
+    <string name="settings_unknown">未知</string>
+    <string name="settings_admin">管理員</string>
+    <string name="settings_yes">是</string>
+    <string name="settings_no">否</string>
+    <string name="settings_library">音樂庫</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d 毫秒</string>
+    <string name="settings_reconnect">重新連線</string>
+    <string name="settings_rechecked">已重新檢查連線</string>
+    <string name="settings_edit_server">編輯伺服器</string>
+    <string name="settings_quick_scan">快速掃描</string>
+    <string name="settings_full_scan">全庫掃描</string>
+    <string name="settings_quick_scan_sent">已要求快速掃描</string>
+    <string name="settings_full_scan_sent">已要求全庫掃描</string>
+    <string name="settings_scan_failed">無法要求掃描</string>
+    <string name="settings_logout">登出伺服器</string>
+    <string name="settings_logout_title">登出伺服器？</string>
+    <string name="settings_logout_message">會清除快取的音訊和封面，已下載的歌曲會保留</string>
+    <string name="settings_target_play">播放</string>
+    <string name="settings_target_download">儲存</string>
+    <string name="settings_bitrate">位元率</string>
+    <string name="settings_format">格式</string>
+    <string name="settings_download_note">內部儲存空間：%1$s</string>
+    <string name="settings_quality_mismatch_warning">播放與快取音質不同時，播放會載入兩份音訊檔案，這會增加網絡用量</string>
+    <string name="settings_no_embedded_cover">無法嵌入封面</string>
+    <string name="settings_audio_cache">音訊快取</string>
+    <string name="settings_artwork_cache">封面快取</string>
+    <string name="settings_total_cache">快取總量</string>
+    <string name="settings_cache_streams">快取播放過的音樂</string>
+    <string name="settings_cache_limit">快取上限</string>
+    <string name="settings_view_cleanup">清理狀態</string>
+    <string name="settings_clear_audio">清除音訊快取</string>
+    <string name="settings_clear_artwork">清除圖像快取</string>
+    <string name="settings_clear_audio_title">清除音訊快取？</string>
+    <string name="settings_clear_artwork_title">清除圖像快取？</string>
+    <string name="settings_clear_audio_message">只會清除播放快取和手動快取的音訊，已下載的歌曲會保留</string>
+    <string name="settings_cleanup_running">正在清除快取…</string>
+    <string name="settings_cleanup_success">快取已清除</string>
+    <string name="settings_cleanup_failed">無法清除快取</string>
+    <string name="settings_cleanup_idle">沒有清理工作</string>
+    <string name="settings_back_to_cache">返回快取設定</string>
+    <string name="settings_size_gb">%1$d GB</string>
+    <string name="settings_size_mb">%1$d MB</string>
+    <string name="settings_size_gb_decimal">%1$.2f GB</string>
+    <string name="settings_size_mb_decimal">%1$.1f MB</string>
+    <string name="settings_size_kb">%1$.0f KB</string>
+    <string name="settings_size_bytes">%1$d B</string>
+    <string name="settings_home_sections">首頁分區</string>
+    <string name="settings_home_keep_one">至少保留一個</string>
+    <string name="settings_home_keep_one_toast">至少保留一個首頁分區</string>
+    <string name="settings_drag_to_reorder">拖動以重新排序</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="other">%1$d 個分區</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="other">%1$d 首歌曲</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="other">%1$d 張專輯</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="other">%1$d 位藝人</item>
+    </plurals>
+    <string name="settings_player">播放器</string>
+    <string name="settings_player_subtitle">調整播放器行為</string>
+    <string name="settings_soft_listening">柔和聆聽</string>
+    <string name="settings_soft_listening_description">降低高頻細節與聲音銳度，在聆聽時減弱音訊的刺激</string>
+</resources>

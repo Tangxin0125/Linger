@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">缓存清单</string>
+    <string name="library_collection_download_title">是否下载播放列表？</string>
+    <string name="library_collection_cache_running">正在缓存清单</string>
+    <string name="library_collection_cache_partial">已缓存部分歌曲</string>
+    <string name="library_collection_cache_complete">已缓存完整清单</string>
+    <string name="library_collection_cache_continue">继续下载完整列表</string>
+    <string name="library_collection_cache_delete">删除这个清单的缓存</string>
+    <string name="library_collection_cache_delete_title">是否删除这个清单的缓存？</string>
+    <string name="library_collection_cache_pause_title">是否暂停缓存该列表？</string>
+    <string name="library_collection_cache_incomplete">部分歌曲未能缓存，请检查网络和缓存上限</string>
+    <string name="library_no_cached_playlists">没有已缓存的播放清单</string>
+</resources>

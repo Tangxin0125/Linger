@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_server">সার্ভার</string>
+    <string name="settings_palette">রঙের প্যালেট</string>
+    <string name="settings_quality">অডিওর মান</string>
+    <string name="settings_cache">ক্যাশ</string>
+    <string name="settings_home">হোম</string>
+    <string name="settings_connected_primary">অনলাইন · প্রধান ঠিকানা</string>
+    <string name="settings_connected_backup">অনলাইন · ব্যাকআপ ঠিকানা</string>
+    <string name="settings_connecting">সংযোগ হচ্ছে…</string>
+    <string name="settings_offline">অফলাইন</string>
+    <string name="settings_quality_subtitle">অডিওর মান বদলান</string>
+    <string name="settings_cache_limit_summary">সীমা: %1$s</string>
+    <string name="settings_address">ঠিকানা</string>
+    <string name="settings_backup_address">ব্যাকআপ ঠিকানা</string>
+    <string name="settings_primary_address">প্রধান ঠিকানা</string>
+    <string name="settings_not_set">সেট করা হয়নি</string>
+    <string name="settings_user">ব্যবহারকারী</string>
+    <string name="settings_status">অবস্থা</string>
+    <string name="settings_latency">বিলম্ব</string>
+    <string name="settings_server_version">সংস্করণ</string>
+    <string name="settings_unknown">অজানা</string>
+    <string name="settings_admin">অ্যাডমিন</string>
+    <string name="settings_yes">হ্যাঁ</string>
+    <string name="settings_no">না</string>
+    <string name="settings_library">সংগীত লাইব্রেরি</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d মি.সে.</string>
+    <string name="settings_reconnect">আবার সংযোগ করুন</string>
+    <string name="settings_rechecked">সংযোগ আবার পরীক্ষা করা হয়েছে</string>
+    <string name="settings_edit_server">সার্ভার সেটিংস বদলান</string>
+    <string name="settings_quick_scan">দ্রুত স্ক্যান</string>
+    <string name="settings_full_scan">পুরো লাইব্রেরি স্ক্যান</string>
+    <string name="settings_quick_scan_sent">দ্রুত স্ক্যানের অনুরোধ পাঠানো হয়েছে</string>
+    <string name="settings_full_scan_sent">পুরো লাইব্রেরি স্ক্যানের অনুরোধ পাঠানো হয়েছে</string>
+    <string name="settings_scan_failed">স্ক্যানের অনুরোধ পাঠানো যায়নি</string>
+    <string name="settings_logout">সার্ভার থেকে সাইন আউট</string>
+    <string name="settings_logout_title">সার্ভার থেকে সাইন আউট করবেন?</string>
+    <string name="settings_logout_message">ক্যাশে থাকা অডিও ও প্রচ্ছদ মুছে যাবে। ডাউনলোড করা গান ঘড়িতে থাকবে</string>
+    <string name="settings_target_play">প্লেব্যাক</string>
+    <string name="settings_target_download">সংরক্ষণ</string>
+    <string name="settings_bitrate">বিটরেট</string>
+    <string name="settings_format">ফরম্যাট</string>
+    <string name="settings_download_note">অভ্যন্তরীণ স্টোরেজ: %1$s</string>
+    <string name="settings_quality_mismatch_warning">প্লেব্যাক ও ক্যাশের অডিওর মান আলাদা হলে গান চালাতে দুটি অডিও ফাইল লোড হবে। এতে নেটওয়ার্কে বেশি ডেটা খরচ হবে</string>
+    <string name="settings_no_embedded_cover">ফাইলে প্রচ্ছদ এম্বেড করা যাবে না</string>
+    <string name="settings_audio_cache">অডিও ক্যাশ</string>
+    <string name="settings_artwork_cache">প্রচ্ছদ ক্যাশ</string>
+    <string name="settings_total_cache">মোট ক্যাশ</string>
+    <string name="settings_cache_streams">বাজানো গান ক্যাশে রাখুন</string>
+    <string name="settings_cache_limit">ক্যাশের সীমা</string>
+    <string name="settings_view_cleanup">পরিষ্কারের অবস্থা</string>
+    <string name="settings_clear_audio">অডিও ক্যাশ সাফ করুন</string>
+    <string name="settings_clear_artwork">ছবির ক্যাশ সাফ করুন</string>
+    <string name="settings_clear_audio_title">অডিও ক্যাশ সাফ করবেন?</string>
+    <string name="settings_clear_artwork_title">ছবির ক্যাশ সাফ করবেন?</string>
+    <string name="settings_clear_audio_message">শুধু চালানোর সময় বা নিজে ক্যাশে রাখা অডিও মুছে যাবে। ডাউনলোড করা গান ঘড়িতে থাকবে</string>
+    <string name="settings_cleanup_running">ক্যাশ সাফ হচ্ছে…</string>
+    <string name="settings_cleanup_success">ক্যাশ সাফ হয়েছে</string>
+    <string name="settings_cleanup_failed">ক্যাশ সাফ করা যায়নি</string>
+    <string name="settings_cleanup_idle">ক্যাশ সাফের কোনো কাজ নেই</string>
+    <string name="settings_back_to_cache">ক্যাশ সেটিংসে ফিরুন</string>
+    <string name="settings_size_gb">%1$d জিবি</string>
+    <string name="settings_size_mb">%1$d এমবি</string>
+    <string name="settings_size_gb_decimal">%1$.2f জিবি</string>
+    <string name="settings_size_mb_decimal">%1$.1f এমবি</string>
+    <string name="settings_size_kb">%1$.0f কেবি</string>
+    <string name="settings_size_bytes">%1$d বাইট</string>
+    <string name="settings_home_sections">হোমের বিভাগ</string>
+    <string name="settings_home_keep_one">অন্তত একটি রাখুন</string>
+    <string name="settings_home_keep_one_toast">হোমে অন্তত একটি বিভাগ রাখুন</string>
+    <string name="settings_drag_to_reorder">ক্রম বদলাতে টানুন</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="one">%1$dটি বিভাগ</item>
+        <item quantity="other">%1$dটি বিভাগ</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="one">%1$dটি গান</item>
+        <item quantity="other">%1$dটি গান</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="one">%1$dটি অ্যালবাম</item>
+        <item quantity="other">%1$dটি অ্যালবাম</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="one">%1$d জন শিল্পী</item>
+        <item quantity="other">%1$d জন শিল্পী</item>
+    </plurals>
+    <string name="settings_player">প্লেয়ার</string>
+    <string name="settings_player_subtitle">প্লেয়ারের আচরণ বদলান</string>
+    <string name="settings_soft_listening">নরমভাবে শোনা</string>
+    <string name="settings_soft_listening_description">উচ্চ-ফ্রিকোয়েন্সির বিবরণ ও শব্দের তীক্ষ্ণতা কমিয়ে শোনার সময় অডিওকে কম উদ্দীপক করে</string>
+</resources>

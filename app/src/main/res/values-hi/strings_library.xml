@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">एल्बम</string>
+    <string name="library_artists">कलाकार</string>
+    <string name="library_genres">संगीत शैलियाँ</string>
+    <string name="library_playlists">प्लेलिस्ट</string>
+    <string name="library_songs">गाने</string>
+    <string name="library_album">एल्बम</string>
+    <string name="library_artist">कलाकार</string>
+    <string name="library_genre">शैली</string>
+    <string name="library_search">खोजें</string>
+    <string name="library_settings">सेटिंग्स</string>
+    <string name="library_offline">आप ऑफ़लाइन हैं</string>
+    <string name="library_catalog_needs_server">कैटलॉग देखने के लिए सर्वर से जुड़ें</string>
+    <string name="library_loading">लोड हो रहा है…</string>
+    <string name="library_loading_albums">एल्बम लोड हो रहे हैं</string>
+    <string name="library_loading_artists">कलाकारों की सूची लोड हो रही है</string>
+    <string name="library_loading_genres">संगीत शैलियाँ लोड हो रही हैं</string>
+    <string name="library_loading_playlists">प्लेलिस्ट लोड हो रही हैं</string>
+    <string name="library_loading_songs">गाने लोड हो रहे हैं</string>
+    <string name="library_loading_local_songs">घड़ी में मौजूद गाने लोड हो रहे हैं</string>
+    <string name="library_sort_by">क्रम का आधार</string>
+    <string name="library_sort_albums">एल्बम क्रमबद्ध करें</string>
+    <string name="library_sort_artists">कलाकार क्रमबद्ध करें</string>
+    <string name="library_sort_genres">शैलियाँ क्रमबद्ध करें</string>
+    <string name="library_sort_name">नाम</string>
+    <string name="library_sort_title">गाने का नाम</string>
+    <string name="library_sort_year">वर्ष</string>
+    <string name="library_sort_added">जोड़ने का समय</string>
+    <string name="library_sort_album_count">एल्बमों की संख्या</string>
+    <string name="library_sort_song_count">गानों की संख्या</string>
+    <string name="library_sorted_by">क्रम का आधार: %1$s</string>
+    <string name="library_retry">फिर कोशिश करें</string>
+    <string name="library_retry_later">बाद में फिर कोशिश करें</string>
+    <string name="library_load_retry">लोड नहीं हुआ · फिर कोशिश करें</string>
+    <string name="library_no_songs">यहाँ अभी कोई गाना नहीं है</string>
+    <string name="library_no_local_category_songs">इस श्रेणी के गाने घड़ी में नहीं हैं</string>
+    <string name="library_album_load_error">एल्बम लोड नहीं हुआ</string>
+    <string name="library_play">चलाएँ</string>
+    <string name="library_shuffle">बेतरतीब क्रम में चलाएँ</string>
+    <string name="library_view_artist">कलाकार देखें</string>
+    <string name="library_artist_needs_server">कलाकार का विवरण देखने के लिए सर्वर से जुड़ें</string>
+    <string name="library_no_cached_genre_songs">इस शैली के गाने कैश में नहीं हैं</string>
+    <string name="library_no_genre_songs">इस शैली के कोई गाने नहीं हैं</string>
+    <string name="library_playlist_load_error">प्लेलिस्ट लोड नहीं हुई</string>
+    <string name="library_playlists_need_server">प्लेलिस्ट देखने के लिए सर्वर से जुड़ें</string>
+    <string name="library_song_details">गाने का विवरण</string>
+    <string name="library_song_read_error">गाने की जानकारी पढ़ी नहीं जा सकी</string>
+    <string name="library_song_missing">फ़ाइल या गाने का रिकॉर्ड अब मौजूद नहीं है</string>
+    <string name="library_unknown">अज्ञात</string>
+    <string name="library_unknown_album">अज्ञात एल्बम</string>
+    <string name="library_unknown_artist">अज्ञात कलाकार</string>
+    <string name="library_unknown_song">अज्ञात गाना</string>
+    <string name="library_album_artist">एल्बम कलाकार</string>
+    <string name="library_track_number">ट्रैक नं.</string>
+    <string name="library_disc_number">डिस्क नं.</string>
+    <string name="library_file_format">फ़ाइल फ़ॉर्मैट</string>
+    <string name="library_original_format">मूल फ़ॉर्मैट</string>
+    <string name="library_bitrate">बिटरेट</string>
+    <string name="library_bit_depth">बिट की गहराई</string>
+    <string name="library_file_size">फ़ाइल का आकार</string>
+    <string name="library_duration">अवधि</string>
+    <string name="library_downloaded">डाउनलोड किए गए गाने</string>
+    <string name="library_loading_downloaded">डाउनलोड किए गए गाने लोड हो रहे हैं</string>
+    <string name="library_downloaded_read_error">डाउनलोड किए गए गाने पढ़े नहीं जा सके</string>
+    <string name="library_no_downloaded">कोई गाना डाउनलोड नहीं है</string>
+    <string name="library_cancel_download">डाउनलोड रद्द करें?</string>
+    <string name="library_cached">कैश में गाने</string>
+    <string name="library_loading_cached">कैश में मौजूद गाने लोड हो रहे हैं</string>
+    <string name="library_no_cached">कैश में कोई गाना नहीं है</string>
+    <string name="library_favorites">पसंदीदा गाने</string>
+    <string name="library_syncing">सिंक हो रहा है</string>
+    <string name="library_sync_failed">सिंक नहीं हो सका</string>
+    <string name="library_loading_favorites">पसंदीदा गाने लोड हो रहे हैं</string>
+    <string name="library_no_favorites">अभी कोई पसंदीदा गाना नहीं है</string>
+    <string name="library_no_cached_favorites">पसंदीदा गाने कैश में नहीं हैं</string>
+    <string name="library_deleted">मिटा दिया गया</string>
+    <string name="library_deleted_download">घड़ी से फ़ाइल हटा दी गई</string>
+    <string name="library_deleted_cache">कैश हटा दिया गया</string>
+    <string name="library_plays_next">इसके बाद बजेगा</string>
+    <string name="library_tab_songs">गाने</string>
+    <string name="library_tab_albums">एल्बम</string>
+    <string name="library_tab_artists">कलाकार</string>
+    <string name="library_search_songs">गाने खोजें</string>
+    <string name="library_search_albums">एल्बम खोजें</string>
+    <string name="library_search_artists">कलाकार खोजें</string>
+    <string name="library_search_failed">खोज विफल रही। बाद में फिर कोशिश करें</string>
+    <string name="library_searching">खोज जारी है…</string>
+    <string name="library_search_offline">ऑफ़लाइन · खोज सिर्फ़ घड़ी की सामग्री में</string>
+    <string name="library_search_no_results">कोई नतीजा नहीं मिला</string>
+    <string name="library_home_offline">ऑफ़लाइन · सिर्फ़ घड़ी की सामग्री दिखाई जाती है</string>
+    <string name="library_kbps">%1$d केबीपीएस</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="one">%1$d गाना</item>
+        <item quantity="other">%1$d गाने</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="one">%1$d एल्बम</item>
+        <item quantity="other">%1$d एल्बम</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="one">%1$d कलाकार</item>
+        <item quantity="other">%1$d कलाकार</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="one">%1$d शैली</item>
+        <item quantity="other">%1$d शैलियाँ</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="one">%1$d प्लेलिस्ट</item>
+        <item quantity="other">%1$d प्लेलिस्ट</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="one">ऑफ़लाइन · %1$d गाना</item>
+        <item quantity="other">ऑफ़लाइन · %1$d गाने</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="one">%1$d डाउनलोड जारी</item>
+        <item quantity="other">%1$d डाउनलोड जारी</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="one">%1$d बिट</item>
+        <item quantity="other">%1$d बिट</item>
+    </plurals>
+</resources>

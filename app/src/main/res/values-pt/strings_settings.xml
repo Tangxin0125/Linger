@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_server">Servidor</string>
+    <string name="settings_palette">Cores</string>
+    <string name="settings_quality">Qualidade de áudio</string>
+    <string name="settings_cache">Cache</string>
+    <string name="settings_home">Início</string>
+    <string name="settings_connected_primary">Online · end. principal</string>
+    <string name="settings_connected_backup">Online · end. alternativo</string>
+    <string name="settings_connecting">Conectando…</string>
+    <string name="settings_offline">Offline</string>
+    <string name="settings_quality_subtitle">Ajustar a qualidade de áudio</string>
+    <string name="settings_cache_limit_summary">Limite: %1$s</string>
+    <string name="settings_address">Endereço</string>
+    <string name="settings_backup_address">Endereço alternativo</string>
+    <string name="settings_primary_address">Endereço principal</string>
+    <string name="settings_not_set">Não definido</string>
+    <string name="settings_user">Usuário</string>
+    <string name="settings_status">Status</string>
+    <string name="settings_latency">Latência</string>
+    <string name="settings_server_version">Versão</string>
+    <string name="settings_unknown">Desconhecida</string>
+    <string name="settings_admin">Admin.</string>
+    <string name="settings_yes">Sim</string>
+    <string name="settings_no">Não</string>
+    <string name="settings_library">Biblioteca musical</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d ms</string>
+    <string name="settings_reconnect">Reconectar</string>
+    <string name="settings_rechecked">Conexão verificada novamente</string>
+    <string name="settings_edit_server">Editar servidor</string>
+    <string name="settings_quick_scan">Escaneamento rápido</string>
+    <string name="settings_full_scan">Escaneamento completo</string>
+    <string name="settings_quick_scan_sent">Escaneamento rápido solicitado</string>
+    <string name="settings_full_scan_sent">Escaneamento de toda a biblioteca solicitado</string>
+    <string name="settings_scan_failed">Não foi possível solicitar o escaneamento</string>
+    <string name="settings_logout">Encerrar sessão no servidor</string>
+    <string name="settings_logout_title">Encerrar sessão no servidor?</string>
+    <string name="settings_logout_message">O áudio e as capas em cache serão apagados. As músicas baixadas serão mantidas</string>
+    <string name="settings_target_play">Reprod.</string>
+    <string name="settings_target_download">Salvar</string>
+    <string name="settings_bitrate">Taxa de bits</string>
+    <string name="settings_format">Formato</string>
+    <string name="settings_download_note">Armazenamento interno: %1$s</string>
+    <string name="settings_quality_mismatch_warning">Se a qualidade de reprodução e a do cache forem diferentes, a reprodução carregará dois arquivos de áudio e consumirá mais dados</string>
+    <string name="settings_no_embedded_cover">Não é possível incorporar a capa</string>
+    <string name="settings_audio_cache">Cache de áudio</string>
+    <string name="settings_artwork_cache">Cache de capas</string>
+    <string name="settings_total_cache">Cache total</string>
+    <string name="settings_cache_streams">Armazenar em cache as músicas reproduzidas</string>
+    <string name="settings_cache_limit">Limite de cache</string>
+    <string name="settings_view_cleanup">Status da limpeza</string>
+    <string name="settings_clear_audio">Limpar cache de áudio</string>
+    <string name="settings_clear_artwork">Limpar cache de imagens</string>
+    <string name="settings_clear_audio_title">Limpar cache de áudio?</string>
+    <string name="settings_clear_artwork_title">Limpar cache de imagens?</string>
+    <string name="settings_clear_audio_message">Só o áudio armazenado em cache durante a reprodução ou manualmente será apagado. As músicas baixadas serão mantidas</string>
+    <string name="settings_cleanup_running">Limpando cache…</string>
+    <string name="settings_cleanup_success">Cache limpo</string>
+    <string name="settings_cleanup_failed">Não foi possível limpar o cache</string>
+    <string name="settings_cleanup_idle">Nenhuma tarefa de limpeza</string>
+    <string name="settings_back_to_cache">Voltar às configurações de cache</string>
+    <string name="settings_size_gb">%1$d GB</string>
+    <string name="settings_size_mb">%1$d MB</string>
+    <string name="settings_size_gb_decimal">%1$.2f GB</string>
+    <string name="settings_size_mb_decimal">%1$.1f MB</string>
+    <string name="settings_size_kb">%1$.0f KB</string>
+    <string name="settings_size_bytes">%1$d B</string>
+    <string name="settings_home_sections">Seções do início</string>
+    <string name="settings_home_keep_one">Mantenha pelo menos uma</string>
+    <string name="settings_home_keep_one_toast">Mantenha pelo menos uma seção da tela inicial</string>
+    <string name="settings_drag_to_reorder">Arraste para reordenar</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="one">%1$d seção</item>
+        <item quantity="other">%1$d seções</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="one">%1$d música</item>
+        <item quantity="other">%1$d músicas</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="one">%1$d álbum</item>
+        <item quantity="other">%1$d álbuns</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="one">%1$d artista</item>
+        <item quantity="other">%1$d artistas</item>
+    </plurals>
+    <string name="settings_player">Reprodutor</string>
+    <string name="settings_player_subtitle">Ajustar o comportamento do reprodutor</string>
+    <string name="settings_soft_listening">Escuta suave</string>
+    <string name="settings_soft_listening_description">Reduz os detalhes das altas frequências e a nitidez do som para tornar a audição menos estimulante</string>
+</resources>

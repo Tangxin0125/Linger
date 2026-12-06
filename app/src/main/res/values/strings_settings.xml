@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_server">Server</string>
+    <string name="settings_palette">Colors</string>
+    <string name="settings_quality">Audio quality</string>
+    <string name="settings_cache">Cache</string>
+    <string name="settings_home">Home</string>
+    <string name="settings_connected_primary">Online · Primary address</string>
+    <string name="settings_connected_backup">Online · Backup address</string>
+    <string name="settings_connecting">Connecting…</string>
+    <string name="settings_offline">Offline</string>
+    <string name="settings_quality_subtitle">Adjust audio quality</string>
+    <string name="settings_cache_limit_summary">Limit: %1$s</string>
+
+    <string name="settings_address">Address</string>
+    <string name="settings_backup_address">Backup address</string>
+    <string name="settings_primary_address">Primary address</string>
+    <string name="settings_not_set">Not set</string>
+    <string name="settings_user">User</string>
+    <string name="settings_status">Status</string>
+    <string name="settings_latency">Latency</string>
+    <string name="settings_server_version">Version</string>
+    <string name="settings_unknown">Unknown</string>
+    <string name="settings_admin">Admin</string>
+    <string name="settings_yes">Yes</string>
+    <string name="settings_no">No</string>
+    <string name="settings_library">Music library</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d ms</string>
+    <string name="settings_reconnect">Reconnect</string>
+    <string name="settings_rechecked">Connection rechecked</string>
+    <string name="settings_edit_server">Edit server</string>
+    <string name="settings_quick_scan">Quick scan</string>
+    <string name="settings_full_scan">Full library scan</string>
+    <string name="settings_quick_scan_sent">Quick scan requested</string>
+    <string name="settings_full_scan_sent">Full library scan requested</string>
+    <string name="settings_scan_failed">Could not request scan</string>
+    <string name="settings_logout">Sign out of the server</string>
+    <string name="settings_logout_title">Sign out of the server?</string>
+    <string name="settings_logout_message">Cached audio and artwork will be cleared. Downloaded songs are kept</string>
+
+    <string name="settings_target_play">Play</string>
+    <string name="settings_target_download">Save</string>
+    <string name="settings_bitrate">Bitrate</string>
+    <string name="settings_format">Format</string>
+    <string name="settings_download_note">Internal storage: %1$s</string>
+    <string name="settings_quality_mismatch_warning">When playback and cache quality differ, playback loads two audio files, increasing network usage</string>
+    <string name="settings_no_embedded_cover">Can’t embed cover art</string>
+
+    <string name="settings_audio_cache">Audio cache</string>
+    <string name="settings_artwork_cache">Artwork cache</string>
+    <string name="settings_total_cache">Total cache</string>
+    <string name="settings_cache_streams">Cache music you play</string>
+    <string name="settings_cache_limit">Cache limit</string>
+    <string name="settings_view_cleanup">Cleanup status</string>
+    <string name="settings_clear_audio">Clear audio cache</string>
+    <string name="settings_clear_artwork">Clear image cache</string>
+    <string name="settings_clear_audio_title">Clear audio cache?</string>
+    <string name="settings_clear_artwork_title">Clear image cache?</string>
+    <string name="settings_clear_audio_message">Only audio cached during playback or manually will be cleared. Downloaded songs will be kept</string>
+    <string name="settings_cleanup_running">Clearing cache…</string>
+    <string name="settings_cleanup_success">Cache cleared</string>
+    <string name="settings_cleanup_failed">Could not clear cache</string>
+    <string name="settings_cleanup_idle">No cleanup tasks</string>
+    <string name="settings_back_to_cache">Back to cache settings</string>
+    <string name="settings_size_gb">%1$d GB</string>
+    <string name="settings_size_mb">%1$d MB</string>
+    <string name="settings_size_gb_decimal">%1$.2f GB</string>
+    <string name="settings_size_mb_decimal">%1$.1f MB</string>
+    <string name="settings_size_kb">%1$.0f KB</string>
+    <string name="settings_size_bytes">%1$d B</string>
+
+    <string name="settings_home_sections">Home sections</string>
+    <string name="settings_home_keep_one">Keep at least one</string>
+    <string name="settings_home_keep_one_toast">Keep at least one Home section</string>
+    <string name="settings_drag_to_reorder">Drag to reorder</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="one">%1$d section</item>
+        <item quantity="other">%1$d sections</item>
+    </plurals>
+    <plurals name="settings_songs">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+    <plurals name="settings_albums">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <plurals name="settings_artists">
+        <item quantity="one">%1$d artist</item>
+        <item quantity="other">%1$d artists</item>
+    </plurals>
+    <string name="settings_player">Player</string>
+    <string name="settings_player_subtitle">Adjust player behavior</string>
+    <string name="settings_soft_listening">Soft listening</string>
+    <string name="settings_soft_listening_description">Reduces high-frequency detail and sound sharpness, making audio less stimulating while listening</string>
+</resources>

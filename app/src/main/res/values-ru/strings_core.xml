@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">Язык</string>
+    <string name="language_system">Язык системы</string>
+    <string name="status_signing_out">Выход…</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_confirm">Подтвердить</string>
+    <string name="action_back_to_top">В начало</string>
+    <string name="action_finish_reorder">Завершить перестановку</string>
+    <string name="action_reorder">Изменить порядок</string>
+    <string name="action_sort_order">Сортировка: %s</string>
+    <string name="quality_original">Оригинал</string>
+    <string name="section_favorites">Избранное</string>
+    <string name="section_playlists">Плейлисты</string>
+    <string name="section_cached">Треки в кэше</string>
+    <string name="section_downloaded">Сохранённые треки</string>
+    <string name="section_songs">Треки</string>
+    <string name="section_albums">Альбомы</string>
+    <string name="section_artists">Исполнители</string>
+    <string name="section_genres">Жанры</string>
+    <string name="palette_indigo">Индиго</string>
+    <string name="palette_teal">Бирюзовый</string>
+    <string name="palette_rose">Ярко-розовый</string>
+    <string name="palette_amber">Янтарный</string>
+    <string name="palette_violet">Фиолетовый</string>
+    <string name="palette_forest">Лесной зелёный</string>
+    <string name="palette_jasmine">Жасмин</string>
+    <string name="bitrate_128">128 кбит/с</string>
+    <string name="bitrate_256">256 кбит/с</string>
+    <string name="bitrate_320">320 кбит/с</string>
+</resources>

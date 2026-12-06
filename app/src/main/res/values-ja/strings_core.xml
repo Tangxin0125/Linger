@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">言語</string>
+    <string name="language_system">システムに従う</string>
+    <string name="status_signing_out">ログアウト中…</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_confirm">OK</string>
+    <string name="action_back_to_top">先頭に戻る</string>
+    <string name="action_finish_reorder">並べ替えを完了</string>
+    <string name="action_reorder">並べ替え</string>
+    <string name="action_sort_order">並べ替え：%s</string>
+    <string name="quality_original">オリジナル</string>
+    <string name="section_favorites">お気に入りの曲</string>
+    <string name="section_playlists">プレイリスト</string>
+    <string name="section_cached">キャッシュ済みの曲</string>
+    <string name="section_downloaded">保存済みの曲</string>
+    <string name="section_songs">曲</string>
+    <string name="section_albums">アルバム</string>
+    <string name="section_artists">アーティスト</string>
+    <string name="section_genres">ジャンル</string>
+    <string name="palette_indigo">藍色</string>
+    <string name="palette_teal">青緑</string>
+    <string name="palette_rose">ローズピンク</string>
+    <string name="palette_amber">琥珀色</string>
+    <string name="palette_violet">すみれ色</string>
+    <string name="palette_forest">フォレストグリーン</string>
+    <string name="palette_jasmine">ジャスミン</string>
+    <string name="bitrate_128">128 kbps</string>
+    <string name="bitrate_256">256 kbps</string>
+    <string name="bitrate_320">320 kbps</string>
+</resources>

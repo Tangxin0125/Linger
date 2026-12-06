@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">सूची कैश करें</string>
+    <string name="library_collection_download_title">प्लेलिस्ट डाउनलोड करें?</string>
+    <string name="library_collection_cache_running">सूची कैश हो रही है</string>
+    <string name="library_collection_cache_partial">कुछ गाने कैश में हैं</string>
+    <string name="library_collection_cache_complete">पूरी सूची कैश में है</string>
+    <string name="library_collection_cache_continue">पूरी सूची कैश करना जारी रखें</string>
+    <string name="library_collection_cache_delete">इस सूची का कैश हटाएँ</string>
+    <string name="library_collection_cache_delete_title">इस सूची का कैश हटाएँ?</string>
+    <string name="library_collection_cache_pause_title">इस सूची की कैशिंग पॉज़ करें?</string>
+    <string name="library_collection_cache_incomplete">कुछ गाने कैश नहीं हो सके। नेटवर्क कनेक्शन और कैश की सीमा जाँचें</string>
+    <string name="library_no_cached_playlists">कैश में कोई प्लेलिस्ट नहीं है</string>
+</resources>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">Ничего не воспроизводится</string>
+    <string name="player_back">Назад</string>
+    <string name="player_guide_seek">Проведите пальцем от края экрана к центру и опишите круг, чтобы изменить позицию воспроизведения</string>
+    <string name="player_guide_exit">Проведите пальцем вверх от нижнего края экрана, чтобы выйти из проигрывателя</string>
+    <string name="player_previous_track">Предыдущий трек</string>
+    <string name="player_pause">Пауза</string>
+    <string name="player_play">Воспроизвести</string>
+    <string name="player_next_track">Следующий трек</string>
+    <string name="player_queue">Очередь</string>
+    <string name="player_remove_favorite">Убрать из избранного</string>
+    <string name="player_add_favorite">В избранное</string>
+    <string name="player_volume">Громкость</string>
+    <string name="player_order_repeat_one">Порядок воспроизведения: повтор одного трека</string>
+    <string name="player_order_shuffle">Порядок воспроизведения: случайный</string>
+    <string name="player_order_sequential">Порядок воспроизведения: по очереди</string>
+    <string name="player_mode_repeat_one">Повтор трека</string>
+    <string name="player_mode_shuffle">Случайный порядок</string>
+    <string name="player_mode_sequential">По порядку</string>
+    <string name="player_list_loop_on">Повтор очереди: вкл.</string>
+    <string name="player_list_loop_off">Повтор очереди: выкл.</string>
+    <string name="player_repeat_queue">Повторять очередь</string>
+    <string name="player_play_once">Воспроизвести очередь один раз</string>
+    <string name="player_timer_running">Таймер (активен)</string>
+    <string name="player_timer">Таймер</string>
+    <string name="player_empty_queue">Очередь пуста</string>
+    <string name="player_move_to_top">Переместить в начало</string>
+    <string name="player_remove_from_queue">Убрать из очереди</string>
+    <string name="player_cancel">Отмена</string>
+    <string name="player_timer_finish_track">Проиграть последнюю песню целиком</string>
+    <string name="player_timer_turn_off">Выключить таймер</string>
+    <string name="player_unknown_track">Неизвестный трек</string>
+    <string name="player_unknown_album">Неизвестный альбом</string>
+    <string name="player_unknown_artist">Неизвестный исполнитель</string>
+    <string name="player_untitled_playlist">Плейлист без названия</string>
+    <string name="player_artist">Исполнитель</string>
+    <string name="player_play_next">Воспроизвести следующим</string>
+    <string name="player_remove_download">Удалить локальный файл</string>
+    <string name="player_save_offline">Сохранить локально</string>
+    <string name="player_remove_cache">Удалить из кэша</string>
+    <string name="player_cache">Кэшировать трек</string>
+    <string name="player_track_details">Сведения о треке</string>
+    <string name="player_confirm_remove_cache">Удалить из кэша?</string>
+    <string name="player_confirm_remove_download">Удалить локальный файл?</string>
+    <string name="player_remove_cache_message">Трек будет удалён из кэша часов и снова попадёт в кэш при следующем воспроизведении</string>
+    <string name="player_remove_download_message">Файл будет удалён с часов. Чтобы слушать офлайн, сохраните его локально заново</string>
+    <string name="player_artwork_saved">Обложка сохранена на часах</string>
+    <string name="player_artwork_save_failed">Не удалось сохранить обложку</string>
+    <string name="player_artwork_save_gallery">Сохранить обложку в галерею</string>
+    <string name="player_artwork_download_original">Скачать оригинальную обложку</string>
+    <string name="player_timer_status">Воспроизведение остановится через %1$s (%2$s)</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s %2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="one">%1$d трек</item>
+        <item quantity="few">%1$d трека</item>
+        <item quantity="many">%1$d треков</item>
+        <item quantity="other">%1$d трека</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="one">%1$d альбом</item>
+        <item quantity="few">%1$d альбома</item>
+        <item quantity="many">%1$d альбомов</item>
+        <item quantity="other">%1$d альбома</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+        <item quantity="other">%1$d минуты</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="few">%1$d секунды</item>
+        <item quantity="many">%1$d секунд</item>
+        <item quantity="other">%1$d секунды</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">Плавное затухание в последние 30 секунд</string>
+</resources>

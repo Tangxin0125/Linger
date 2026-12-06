@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_albums">專輯</string>
+    <string name="library_artists">藝人</string>
+    <string name="library_genres">曲風</string>
+    <string name="library_playlists">播放清單</string>
+    <string name="library_songs">歌曲</string>
+    <string name="library_album">專輯</string>
+    <string name="library_artist">藝人</string>
+    <string name="library_genre">曲風</string>
+    <string name="library_search">搜尋</string>
+    <string name="library_settings">設定</string>
+    <string name="library_offline">目前離線</string>
+    <string name="library_catalog_needs_server">連線至伺服器後即可瀏覽</string>
+    <string name="library_loading">載入中…</string>
+    <string name="library_loading_albums">正在載入專輯</string>
+    <string name="library_loading_artists">正在載入藝人</string>
+    <string name="library_loading_genres">正在載入曲風</string>
+    <string name="library_loading_playlists">正在載入播放清單</string>
+    <string name="library_loading_songs">正在載入歌曲</string>
+    <string name="library_loading_local_songs">正在載入本機歌曲</string>
+    <string name="library_sort_by">排序方式</string>
+    <string name="library_sort_albums">專輯排序</string>
+    <string name="library_sort_artists">藝人排序</string>
+    <string name="library_sort_genres">曲風排序</string>
+    <string name="library_sort_name">名稱</string>
+    <string name="library_sort_title">歌名</string>
+    <string name="library_sort_year">年份</string>
+    <string name="library_sort_added">加入時間</string>
+    <string name="library_sort_album_count">專輯數</string>
+    <string name="library_sort_song_count">歌曲數</string>
+    <string name="library_sorted_by">排序：%1$s</string>
+    <string name="library_retry">重試</string>
+    <string name="library_retry_later">請稍後再試</string>
+    <string name="library_load_retry">載入失敗 · 重試</string>
+    <string name="library_no_songs">這裡還沒有歌曲</string>
+    <string name="library_no_local_category_songs">此分類沒有本機歌曲</string>
+    <string name="library_album_load_error">無法載入專輯</string>
+    <string name="library_play">播放</string>
+    <string name="library_shuffle">隨機播放</string>
+    <string name="library_view_artist">查看藝人</string>
+    <string name="library_artist_needs_server">連線至伺服器後即可查看藝人詳細資料</string>
+    <string name="library_no_cached_genre_songs">此曲風沒有快取歌曲</string>
+    <string name="library_no_genre_songs">此曲風沒有歌曲</string>
+    <string name="library_playlist_load_error">無法載入播放清單</string>
+    <string name="library_playlists_need_server">連線至伺服器後即可查看播放清單</string>
+    <string name="library_song_details">歌曲詳細資料</string>
+    <string name="library_song_read_error">無法讀取歌曲</string>
+    <string name="library_song_missing">檔案或歌曲紀錄已不存在</string>
+    <string name="library_unknown">未知</string>
+    <string name="library_unknown_album">未知專輯</string>
+    <string name="library_unknown_artist">未知藝人</string>
+    <string name="library_unknown_song">未知歌曲</string>
+    <string name="library_album_artist">專輯藝人</string>
+    <string name="library_track_number">曲目編號</string>
+    <string name="library_disc_number">碟號</string>
+    <string name="library_file_format">檔案格式</string>
+    <string name="library_original_format">原始格式</string>
+    <string name="library_bitrate">位元率</string>
+    <string name="library_bit_depth">位元深度</string>
+    <string name="library_file_size">檔案大小</string>
+    <string name="library_duration">長度</string>
+    <string name="library_downloaded">已下載歌曲</string>
+    <string name="library_loading_downloaded">正在載入已下載歌曲</string>
+    <string name="library_downloaded_read_error">無法讀取已下載歌曲</string>
+    <string name="library_no_downloaded">還沒有已下載歌曲</string>
+    <string name="library_cancel_download">取消下載？</string>
+    <string name="library_cached">已快取歌曲</string>
+    <string name="library_loading_cached">正在讀取已快取歌曲</string>
+    <string name="library_no_cached">還沒有快取歌曲</string>
+    <string name="library_favorites">喜愛歌曲</string>
+    <string name="library_syncing">同步中</string>
+    <string name="library_sync_failed">同步失敗</string>
+    <string name="library_loading_favorites">正在載入喜愛歌曲</string>
+    <string name="library_no_favorites">還沒有喜愛歌曲</string>
+    <string name="library_no_cached_favorites">沒有已快取的喜愛歌曲</string>
+    <string name="library_deleted">已刪除</string>
+    <string name="library_deleted_download">已刪除本機檔案</string>
+    <string name="library_deleted_cache">已移除快取</string>
+    <string name="library_plays_next">將作為下一首播放</string>
+    <string name="library_tab_songs">歌曲</string>
+    <string name="library_tab_albums">專輯</string>
+    <string name="library_tab_artists">藝人</string>
+    <string name="library_search_songs">搜尋歌曲</string>
+    <string name="library_search_albums">搜尋專輯</string>
+    <string name="library_search_artists">搜尋藝人</string>
+    <string name="library_search_failed">搜尋失敗，請稍後再試</string>
+    <string name="library_searching">搜尋中…</string>
+    <string name="library_search_offline">離線 · 僅搜尋本機內容</string>
+    <string name="library_search_no_results">找不到結果</string>
+    <string name="library_home_offline">離線 · 僅顯示本機內容</string>
+    <string name="library_kbps">%1$d kbps</string>
+    <string name="library_number">%1$d</string>
+    <string name="library_metadata_pair">%1$s · %2$s</string>
+    <string name="library_metadata_triple">%1$s · %2$s · %3$s</string>
+
+    <plurals name="library_songs_count">
+        <item quantity="other">%1$d 首歌</item>
+    </plurals>
+
+    <plurals name="library_albums_count">
+        <item quantity="other">%1$d 張專輯</item>
+    </plurals>
+
+    <plurals name="library_artists_count">
+        <item quantity="other">%1$d 位藝人</item>
+    </plurals>
+
+    <plurals name="library_genres_count">
+        <item quantity="other">%1$d 種曲風</item>
+    </plurals>
+
+    <plurals name="library_playlists_count">
+        <item quantity="other">%1$d 個播放清單</item>
+    </plurals>
+
+    <plurals name="library_offline_songs_count">
+        <item quantity="other">離線 · %1$d 首歌</item>
+    </plurals>
+
+    <plurals name="library_downloads_active">
+        <item quantity="other">%1$d 個下載中</item>
+    </plurals>
+
+    <plurals name="library_bits">
+        <item quantity="other">%1$d 位元</item>
+    </plurals>
+</resources>

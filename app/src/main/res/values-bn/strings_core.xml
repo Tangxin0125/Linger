@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_title">ভাষা</string>
+    <string name="language_system">সিস্টেমের ভাষা</string>
+    <string name="status_signing_out">সাইন আউট হচ্ছে…</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_back_to_top">শুরুতে ফিরুন</string>
+    <string name="action_finish_reorder">ক্রম বদলানো শেষ করুন</string>
+    <string name="action_reorder">ক্রম বদলান</string>
+    <string name="action_sort_order">ক্রম: %s</string>
+    <string name="quality_original">মূল</string>
+    <string name="section_favorites">পছন্দের গান</string>
+    <string name="section_playlists">প্লেলিস্ট</string>
+    <string name="section_cached">ক্যাশ করা গান</string>
+    <string name="section_downloaded">সংরক্ষিত গান</string>
+    <string name="section_songs">গান</string>
+    <string name="section_albums">অ্যালবাম</string>
+    <string name="section_artists">শিল্পী</string>
+    <string name="section_genres">ধরন</string>
+    <string name="palette_indigo">ইন্ডিগো</string>
+    <string name="palette_teal">নীলচে সবুজ</string>
+    <string name="palette_rose">গাঢ় গোলাপি</string>
+    <string name="palette_amber">অ্যাম্বার</string>
+    <string name="palette_violet">বেগুনি</string>
+    <string name="palette_forest">বনের সবুজ</string>
+    <string name="palette_jasmine">জুঁই</string>
+    <string name="bitrate_128">128 kbps</string>
+    <string name="bitrate_256">256 kbps</string>
+    <string name="bitrate_320">320 kbps</string>
+</resources>

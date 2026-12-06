@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_server">सर्वर</string>
+    <string name="settings_palette">रंगों का पैलेट</string>
+    <string name="settings_quality">ऑडियो क्वालिटी</string>
+    <string name="settings_cache">कैश</string>
+    <string name="settings_home">होम</string>
+    <string name="settings_connected_primary">ऑनलाइन · मुख्य पता</string>
+    <string name="settings_connected_backup">ऑनलाइन · बैकअप पता</string>
+    <string name="settings_connecting">कनेक्ट हो रहा है…</string>
+    <string name="settings_offline">ऑफ़लाइन</string>
+    <string name="settings_quality_subtitle">ऑडियो क्वालिटी बदलें</string>
+    <string name="settings_cache_limit_summary">सीमा: %1$s</string>
+    <string name="settings_address">पता</string>
+    <string name="settings_backup_address">बैकअप पता</string>
+    <string name="settings_primary_address">मुख्य पता</string>
+    <string name="settings_not_set">सेट नहीं है</string>
+    <string name="settings_user">यूज़र</string>
+    <string name="settings_status">स्थिति</string>
+    <string name="settings_latency">देरी</string>
+    <string name="settings_server_version">वर्शन</string>
+    <string name="settings_unknown">अज्ञात</string>
+    <string name="settings_admin">एडमिन</string>
+    <string name="settings_yes">हाँ</string>
+    <string name="settings_no">नहीं</string>
+    <string name="settings_library">म्यूज़िक लाइब्रेरी</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d मि.से.</string>
+    <string name="settings_reconnect">फिर से कनेक्ट करें</string>
+    <string name="settings_rechecked">कनेक्शन फिर से जाँचा गया</string>
+    <string name="settings_edit_server">सर्वर सेटिंग्स बदलें</string>
+    <string name="settings_quick_scan">तेज़ स्कैन</string>
+    <string name="settings_full_scan">पूरी लाइब्रेरी स्कैन करें</string>
+    <string name="settings_quick_scan_sent">तेज़ स्कैन का अनुरोध भेजा गया</string>
+    <string name="settings_full_scan_sent">पूरी लाइब्रेरी के स्कैन का अनुरोध भेजा गया</string>
+    <string name="settings_scan_failed">स्कैन का अनुरोध नहीं भेजा जा सका</string>
+    <string name="settings_logout">सर्वर से साइन आउट</string>
+    <string name="settings_logout_title">सर्वर से साइन आउट करें?</string>
+    <string name="settings_logout_message">कैश का ऑडियो और कवर हट जाएँगे। डाउनलोड किए गए गाने घड़ी में रहेंगे</string>
+    <string name="settings_target_play">प्लेबैक</string>
+    <string name="settings_target_download">सहेजें</string>
+    <string name="settings_bitrate">बिटरेट</string>
+    <string name="settings_format">फ़ॉर्मैट</string>
+    <string name="settings_download_note">इंटरनल स्टोरेज: %1$s</string>
+    <string name="settings_quality_mismatch_warning">प्लेबैक और कैश की क्वालिटी अलग होने पर गाना चलाते समय दो ऑडियो फ़ाइलें लोड होंगी। इससे नेटवर्क डेटा का इस्तेमाल बढ़ेगा</string>
+    <string name="settings_no_embedded_cover">फ़ाइल में कवर एम्बेड नहीं किया जा सकता</string>
+    <string name="settings_audio_cache">ऑडियो कैश</string>
+    <string name="settings_artwork_cache">कवर कैश</string>
+    <string name="settings_total_cache">कुल कैश</string>
+    <string name="settings_cache_streams">चलाए गए गाने कैश करें</string>
+    <string name="settings_cache_limit">कैश की सीमा</string>
+    <string name="settings_view_cleanup">सफ़ाई की स्थिति</string>
+    <string name="settings_clear_audio">ऑडियो कैश साफ़ करें</string>
+    <string name="settings_clear_artwork">इमेज कैश साफ़ करें</string>
+    <string name="settings_clear_audio_title">ऑडियो कैश साफ़ करें?</string>
+    <string name="settings_clear_artwork_title">इमेज कैश साफ़ करें?</string>
+    <string name="settings_clear_audio_message">सिर्फ़ प्लेबैक के दौरान या मैन्युअल तरीके से कैश किया गया ऑडियो हटेगा। डाउनलोड किए गए गाने घड़ी में रहेंगे</string>
+    <string name="settings_cleanup_running">कैश साफ़ हो रहा है…</string>
+    <string name="settings_cleanup_success">कैश साफ़ हो गया</string>
+    <string name="settings_cleanup_failed">कैश साफ़ नहीं हो सका</string>
+    <string name="settings_cleanup_idle">कैश साफ़ करने का कोई काम नहीं है</string>
+    <string name="settings_back_to_cache">कैश सेटिंग्स पर लौटें</string>
+    <string name="settings_size_gb">%1$d जीबी</string>
+    <string name="settings_size_mb">%1$d एमबी</string>
+    <string name="settings_size_gb_decimal">%1$.2f जीबी</string>
+    <string name="settings_size_mb_decimal">%1$.1f एमबी</string>
+    <string name="settings_size_kb">%1$.0f केबी</string>
+    <string name="settings_size_bytes">%1$d बाइट</string>
+    <string name="settings_home_sections">होम के सेक्शन</string>
+    <string name="settings_home_keep_one">कम से कम एक रखें</string>
+    <string name="settings_home_keep_one_toast">होम पर कम से कम एक सेक्शन रखें</string>
+    <string name="settings_drag_to_reorder">क्रम बदलने के लिए खींचें</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="one">%1$d सेक्शन</item>
+        <item quantity="other">%1$d सेक्शन</item>
+    </plurals>
+
+    <plurals name="settings_songs">
+        <item quantity="one">%1$d गाना</item>
+        <item quantity="other">%1$d गाने</item>
+    </plurals>
+
+    <plurals name="settings_albums">
+        <item quantity="one">%1$d एल्बम</item>
+        <item quantity="other">%1$d एल्बम</item>
+    </plurals>
+
+    <plurals name="settings_artists">
+        <item quantity="one">%1$d कलाकार</item>
+        <item quantity="other">%1$d कलाकार</item>
+    </plurals>
+    <string name="settings_player">प्लेयर</string>
+    <string name="settings_player_subtitle">प्लेयर का व्यवहार बदलें</string>
+    <string name="settings_soft_listening">सॉफ्ट लिसनिंग</string>
+    <string name="settings_soft_listening_description">उच्च-फ़्रीक्वेंसी विवरण और ध्वनि की तीक्ष्णता घटाता है, ताकि सुनते समय ऑडियो कम उत्तेजक लगे</string>
+</resources>

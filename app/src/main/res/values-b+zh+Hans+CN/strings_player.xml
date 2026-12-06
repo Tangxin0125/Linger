@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_nothing_playing">暂无播放</string>
+    <string name="player_back">返回</string>
+    <string name="player_guide_seek">从屏幕边缘向内滑动并画圈，即可调整播放进度</string>
+    <string name="player_guide_exit">从屏幕底部上滑即可退出播放器</string>
+    <string name="player_previous_track">上一首</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_play">播放</string>
+    <string name="player_next_track">下一首</string>
+    <string name="player_queue">播放队列</string>
+    <string name="player_remove_favorite">取消收藏</string>
+    <string name="player_add_favorite">收藏</string>
+    <string name="player_volume">音量</string>
+    <string name="player_order_repeat_one">播放顺序：单曲循环</string>
+    <string name="player_order_shuffle">播放顺序：随机播放</string>
+    <string name="player_order_sequential">播放顺序：顺序播放</string>
+    <string name="player_mode_repeat_one">单曲循环</string>
+    <string name="player_mode_shuffle">随机播放</string>
+    <string name="player_mode_sequential">顺序播放</string>
+    <string name="player_list_loop_on">"列表循环   开"</string>
+    <string name="player_list_loop_off">"列表循环   关"</string>
+    <string name="player_repeat_queue">循环队列</string>
+    <string name="player_play_once">队列仅播一次</string>
+    <string name="player_timer_running">定时器（运行中）</string>
+    <string name="player_timer">定时器</string>
+    <string name="player_empty_queue">播放队列为空</string>
+    <string name="player_move_to_top">移至顶部</string>
+    <string name="player_remove_from_queue">从队列移除</string>
+    <string name="player_cancel">取消</string>
+    <string name="player_timer_finish_track">播放完整的末尾歌曲</string>
+    <string name="player_timer_turn_off">关闭定时器</string>
+    <string name="player_unknown_track">未知歌曲</string>
+    <string name="player_unknown_album">未知专辑</string>
+    <string name="player_unknown_artist">未知艺人</string>
+    <string name="player_untitled_playlist">未命名播放列表</string>
+    <string name="player_artist">艺人</string>
+    <string name="player_play_next">下一首播放</string>
+    <string name="player_remove_download">删除本地文件</string>
+    <string name="player_save_offline">储存至本地</string>
+    <string name="player_remove_cache">删除缓存</string>
+    <string name="player_cache">缓存歌曲</string>
+    <string name="player_track_details">歌曲详情</string>
+    <string name="player_confirm_remove_cache">删除缓存？</string>
+    <string name="player_confirm_remove_download">删除本地文件？</string>
+    <string name="player_remove_cache_message">手表上的缓存将被删除，下次播放时会重新缓存</string>
+    <string name="player_remove_download_message">文件将从手表删除。重新储存后才能离线播放</string>
+    <string name="player_artwork_saved">封面已保存到手表</string>
+    <string name="player_artwork_save_failed">无法保存封面</string>
+    <string name="player_artwork_save_gallery">保存封面到相册</string>
+    <string name="player_artwork_download_original">下载原始封面</string>
+    <string name="player_timer_status">%1$s 后停止播放（%2$s）</string>
+    <string name="player_queue_summary">%1$s · %2$s</string>
+    <string name="player_seek_time">%1$s / %2$s</string>
+    <string name="player_timer_duration_pair">%1$s %2$s</string>
+    <plurals name="player_track_count">
+        <item quantity="other">%1$d首</item>
+    </plurals>
+    <plurals name="player_album_count">
+        <item quantity="other">%1$d张专辑</item>
+    </plurals>
+    <plurals name="player_timer_hours">
+        <item quantity="other">%1$d小时</item>
+    </plurals>
+    <plurals name="player_timer_minutes">
+        <item quantity="other">%1$d分钟</item>
+    </plurals>
+    <plurals name="player_timer_seconds">
+        <item quantity="other">%1$d秒</item>
+    </plurals>
+    <string name="player_timer_fade_last_thirty">最后30秒淡出</string>
+</resources>

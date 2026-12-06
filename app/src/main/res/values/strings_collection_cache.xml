@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="library_collection_download">Cache list</string>
+    <string name="library_collection_download_title">Download playlist?</string>
+    <string name="library_collection_cache_running">Caching list</string>
+    <string name="library_collection_cache_partial">Some songs cached</string>
+    <string name="library_collection_cache_complete">Entire list cached</string>
+    <string name="library_collection_cache_continue">Resume caching the full list</string>
+    <string name="library_collection_cache_delete">Delete this list’s cache</string>
+    <string name="library_collection_cache_delete_title">Delete this list’s cache?</string>
+    <string name="library_collection_cache_pause_title">Pause caching this list?</string>
+    <string name="library_collection_cache_incomplete">Some songs could not be cached. Check your network connection and cache limit</string>
+    <string name="library_no_cached_playlists">No cached playlists</string>
+</resources>

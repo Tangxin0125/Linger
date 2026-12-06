@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">設定</string>
+    <string name="settings_server">サーバー</string>
+    <string name="settings_palette">配色</string>
+    <string name="settings_quality">音質</string>
+    <string name="settings_cache">キャッシュ</string>
+    <string name="settings_home">ホーム</string>
+    <string name="settings_connected_primary">オンライン · メインアドレス</string>
+    <string name="settings_connected_backup">オンライン · 予備アドレス</string>
+    <string name="settings_connecting">接続中…</string>
+    <string name="settings_offline">オフライン</string>
+    <string name="settings_quality_subtitle">音質を調整</string>
+    <string name="settings_cache_limit_summary">上限：%1$s</string>
+
+    <string name="settings_address">アドレス</string>
+    <string name="settings_backup_address">予備アドレス</string>
+    <string name="settings_primary_address">メインアドレス</string>
+    <string name="settings_not_set">未設定</string>
+    <string name="settings_user">ユーザー</string>
+    <string name="settings_status">状態</string>
+    <string name="settings_latency">遅延</string>
+    <string name="settings_server_version">バージョン</string>
+    <string name="settings_unknown">不明</string>
+    <string name="settings_admin">管理者</string>
+    <string name="settings_yes">はい</string>
+    <string name="settings_no">いいえ</string>
+    <string name="settings_library">ライブラリ</string>
+    <string name="settings_library_counts">%1$s\n%2$s\n%3$s</string>
+    <string name="settings_milliseconds">%1$d ms</string>
+    <string name="settings_reconnect">再接続</string>
+    <string name="settings_rechecked">接続を再確認しました</string>
+    <string name="settings_edit_server">サーバーを編集</string>
+    <string name="settings_quick_scan">クイックスキャン</string>
+    <string name="settings_full_scan">ライブラリ全体をスキャン</string>
+    <string name="settings_quick_scan_sent">クイックスキャンをリクエストしました</string>
+    <string name="settings_full_scan_sent">ライブラリ全体のスキャンをリクエストしました</string>
+    <string name="settings_scan_failed">スキャンをリクエストできませんでした</string>
+    <string name="settings_logout">サーバーからログアウト</string>
+    <string name="settings_logout_title">サーバーからログアウトしますか？</string>
+    <string name="settings_logout_message">キャッシュされた音声とジャケット画像は削除されます。ダウンロードした曲は残ります</string>
+
+    <string name="settings_target_play">再生</string>
+    <string name="settings_target_download">保存</string>
+    <string name="settings_bitrate">ビットレート</string>
+    <string name="settings_format">形式</string>
+    <string name="settings_download_note">内部ストレージ：%1$s</string>
+    <string name="settings_quality_mismatch_warning">再生とキャッシュの音質が異なる場合、再生時に音声ファイルを2つ読み込むため、通信量が増えます</string>
+    <string name="settings_no_embedded_cover">ジャケット画像を埋め込めません</string>
+
+    <string name="settings_audio_cache">音声キャッシュ</string>
+    <string name="settings_artwork_cache">ジャケット画像のキャッシュ</string>
+    <string name="settings_total_cache">キャッシュ合計</string>
+    <string name="settings_cache_streams">再生した曲をキャッシュ</string>
+    <string name="settings_cache_limit">キャッシュ上限</string>
+    <string name="settings_view_cleanup">削除状況</string>
+    <string name="settings_clear_audio">音声キャッシュを削除</string>
+    <string name="settings_clear_artwork">画像キャッシュを削除</string>
+    <string name="settings_clear_audio_title">音声キャッシュを削除しますか？</string>
+    <string name="settings_clear_artwork_title">画像キャッシュを削除しますか？</string>
+    <string name="settings_clear_audio_message">再生時や手動でキャッシュした音声のみ削除します。ダウンロードした曲は残ります</string>
+    <string name="settings_cleanup_running">キャッシュを削除中…</string>
+    <string name="settings_cleanup_success">キャッシュを削除しました</string>
+    <string name="settings_cleanup_failed">キャッシュを削除できませんでした</string>
+    <string name="settings_cleanup_idle">削除タスクはありません</string>
+    <string name="settings_back_to_cache">キャッシュ設定に戻る</string>
+    <string name="settings_size_gb">%1$d GB</string>
+    <string name="settings_size_mb">%1$d MB</string>
+    <string name="settings_size_gb_decimal">%1$.2f GB</string>
+    <string name="settings_size_mb_decimal">%1$.1f MB</string>
+    <string name="settings_size_kb">%1$.0f KB</string>
+    <string name="settings_size_bytes">%1$d B</string>
+
+    <string name="settings_home_sections">ホームのセクション</string>
+    <string name="settings_home_keep_one">1つ以上残す</string>
+    <string name="settings_home_keep_one_toast">ホームのセクションを1つ以上残してください</string>
+    <string name="settings_drag_to_reorder">ドラッグで並べ替え</string>
+
+    <plurals name="settings_home_section_count">
+        <item quantity="other">%1$dセクション</item>
+    </plurals>
+    <plurals name="settings_songs">
+        <item quantity="other">%1$d曲</item>
+    </plurals>
+    <plurals name="settings_albums">
+        <item quantity="other">アルバム%1$d枚</item>
+    </plurals>
+    <plurals name="settings_artists">
+        <item quantity="other">アーティスト%1$d組</item>
+    </plurals>
+
+    <string name="settings_player">プレーヤー</string>
+    <string name="settings_player_subtitle">プレーヤーの動作を調整</string>
+    <string name="settings_soft_listening">やさしい音で聴く</string>
+    <string name="settings_soft_listening_description">高音域の細かい音と音の鋭さを抑え、耳への刺激を和らげます</string>
+</resources>
